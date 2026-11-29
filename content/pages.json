@@ -2408,7 +2408,7 @@
    "primary_cta_link": "contact-proposal",
    "primary_cta_intent": "I want standard equipment|A-9",
    "secondary_cta": {
-    "label": "Brochure, data sheet and manual",
+    "label": "Brochure and data sheet",
     "link": "a-9#documents"
    },
    "blocks": [
@@ -2614,7 +2614,7 @@
      "type": "docs",
      "nav": "Documents",
      "anchor": "documents",
-     "h": "Brochure, data sheet and manual",
+     "h": "Brochure and data sheet",
      "key": 0,
      "items": [
       {
@@ -2628,12 +2628,6 @@
        "file": "assets/docs/A-9_data_sheet.pdf",
        "icon": "binder",
        "d": "Two pages: performance, electrical, controls, operating limits, dimensions, connections, consumables and materials. PDF, 1.8 MB."
-      },
-      {
-       "t": "A-9 operation and maintenance manual",
-       "file": "assets/docs/A-9_OM_manual.pdf",
-       "icon": "clipboard",
-       "d": "Installation, start-up, operation, the fault light, maintenance schedule, cleaning and decommissioning. PDF, 2.8 MB."
       }
      ]
     },
@@ -2710,7 +2704,7 @@
    },
    "todo": [
     "Equipment (2026-11-29): the page follows the A-9 data sheet AQ-A9-DS and brochure AQ-A9-BR, Rev A (November 2026), from the aerowell repository at 3e74ea9. The product is named \"Aquemi A-9\" (owner decision 2026-11-26): \"AeroWell\" appears nowhere; the page id aerowell became a-9. Tank Fill configuration only; Direct Feed is not offered and is not mentioned.",
-    "Documents: brochure, data sheet and the O&M manual AQ-A9-OM (customer documents, Rev A) are served from assets/docs/ and open from the Documents section. Keep them in step with the repository. The design brief and the pricing analysis are internal and are never published.",
+    "Documents: the brochure and data sheet (customer documents, Rev A) are served from assets/docs/ and open from the Documents section. Keep them in step with the repository. The O&M manual AQ-A9-OM is not published (owner, 2026-11-29). The design brief and the pricing analysis are internal and are never published.",
     "Figures are estimates: no complete unit has been tested against the production rating. 34 L/day is the condensing-unit maker's rating; running power, efficiency, flow to the tank, buffer volume and weights are calculated or catalogue figures. Replace with measured figures after a built unit is tested at the rating point.",
     "Certification: none. The unit is not certified to any drinking-water standard and not listed by an electrical testing laboratory; the page says both. No NSF or UL claim (owner decision). No lab water-quality results are published.",
     "Warranty: the draft terms in the repository await review by a lawyer licensed in Ontario; until then the page, like the data sheet, says \"warranty terms on request\".",
