@@ -14,7 +14,7 @@ The current offering is a modular polypropylene (PP) package with PVC pretreatme
 
 ## EMI and Products restructure (retired 2026-11-23)
 
-The Systems section became **EMI**, the modular skid system (PT, RO, EDI, SDS skids and Controls), and a **Products** section was added for the standard items (P-40, P-80, dosing tank, AeroWell). Two pages were retired to `products-2026-11/`; nothing of theirs that buyers use was lost:
+The Systems section became **EMI**, the modular skid system (PT, RO, EDI, SDS skids and Controls), and a **Products** section was added for the standard items (P-40, P-80, dosing tank, A-9 (first drafted as AeroWell; renamed 2026-11-29)). Two pages were retired to `products-2026-11/`; nothing of theirs that buyers use was lost:
 
 | Page | Where its content went |
 | --- | --- |

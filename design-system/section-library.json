@@ -4874,6 +4874,7 @@
    "best_for": "ParamTiles sets a system's design parameters as a Swiss grid of numbered tiles with one blueprint cell of the skid, so each parameter reads as its own panel and the whole grid scans at a glance.",
    "held": "8-10",
    "pages": [
+    "a-9",
     "p-40"
    ],
    "instances": [
@@ -4966,6 +4967,16 @@
      "last_seen": "2026-11-24",
      "commit": "59fbf55",
      "hash": "1371453967"
+    },
+    {
+     "page": "a-9",
+     "slot": 1,
+     "h": "Technical data",
+     "status": "live",
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29",
+     "commit": "e49c9b0",
+     "hash": "16b850d289"
     }
    ]
   },
@@ -7784,6 +7795,7 @@
    "best_for": "SparesKit reads like-for-like rules off the spares kit: a tray (a shadow board seen from above) with one pocket per part, each part drawn flat in line art in its cut-out, and under it the answers: \"=\" like for like when, \"≠\" a change when, \"→\" what follows a change.",
    "held": "4-7",
    "pages": [
+    "a-9",
     "p-40"
    ],
    "instances": [
@@ -7816,6 +7828,16 @@
      "last_seen": "2026-11-24",
      "commit": "59fbf55",
      "hash": "e95b7ac4a8"
+    },
+    {
+     "page": "a-9",
+     "slot": 2,
+     "h": "Consumables",
+     "status": "live",
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29",
+     "commit": "e49c9b0",
+     "hash": "09c46e162a"
     }
    ]
   },
@@ -9532,9 +9554,9 @@
    "status": "live",
    "fields": "h, stages (or items) [{t, d, spot | icon, label, fx}]. label: a short stop name for the mono code (\"Feed\", \"RO 1\"; default the first word of t). fx: \"gas\" draws a few rising bubbles over that stop. optional: true (or the word to show, a string) marks a stage fitted only on some systems (DR-018 rule 2: optional equipment is never drawn as standard): its stop is drawn dashed (node ring, and the phone bend) and its mono code carries \"Where fitted\" (or the given word) after the label; the class is-optional is set on the stop.",
    "best_for": "WindingRoute draws a treatment train as one winding pipe across a navy band, each stage a stop on the wave with its line glyph, so the reader follows the water stage by stage.",
-   "held": "4-7",
+   "held": "4-8",
    "pages": [
-    "aerowell",
+    "a-9",
     "emi-edi",
     "emi-ro",
     "p-40"
@@ -9654,9 +9676,9 @@
      "page": "aerowell",
      "slot": 0,
      "h": "How air becomes water",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-11-29",
      "commit": "7a69563",
      "hash": "db15dc9527"
     },
@@ -9669,6 +9691,16 @@
      "last_seen": "2026-11-24",
      "commit": "59fbf55",
      "hash": "a7e078ab54"
+    },
+    {
+     "page": "a-9",
+     "slot": 0,
+     "h": "From room air to your storage tank",
+     "status": "live",
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29",
+     "commit": "e49c9b0",
+     "hash": "e370c0101f"
     }
    ]
   },

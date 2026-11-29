@@ -185,6 +185,62 @@
     ],
     "key": false
    }
+  },
+  {
+   "page": "a-9",
+   "slot": 2,
+   "h": "Consumables",
+   "status": "live",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "commit": "e49c9b0",
+   "hash": "09c46e162a",
+   "block": {
+    "type": "table",
+    "look": "spares-kit",
+    "nav": "Consumables",
+    "anchor": "consumables",
+    "h": "Consumables",
+    "intro": "Component makers' intervals; in continuous operation change the air filter every 3 months and all water filters at least once a year.",
+    "cols": [
+     "Item",
+     "Rating",
+     "Change every"
+    ],
+    "kit": [
+     "seal",
+     "cartridge",
+     "lamp",
+     "cartridge"
+    ],
+    "marks": [
+     "⌀",
+     "⟳"
+    ],
+    "key": false,
+    "rows": [
+     [
+      "Air filter",
+      "MERV 13",
+      "3 to 6 months"
+     ],
+     [
+      "Stages 1 to 4 package",
+      "5 µm, 0.01 µm, KDF and carbon, carbon",
+      "6 to 12 months, all four together"
+     ],
+     [
+      "Stage 5 LED UV module",
+      "LED, 24 V DC",
+      "7,000 hours"
+     ],
+     [
+      "Stage 6 mineral cartridge",
+      "Remineralisation",
+      "6 to 12 months"
+     ]
+    ]
+   }
   }
  ]
 }

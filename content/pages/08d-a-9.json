@@ -1,0 +1,346 @@
+{
+ "id": "a-9",
+ "section": "Equipment",
+ "nav_label": "A-9 atmospheric water generator",
+ "title": "A-9 atmospheric water generator: water from the air | Aquemi",
+ "meta": "The Aquemi A-9 condenses water from room air, treats it in six stages and fills your own storage tank: about 34 L (9 US gal) a day at 26 °C and 60 % RH, wired on site to a 120 V supply.",
+ "path": "/products/a-9/",
+ "eyebrow": "PRODUCTS · A-9 · ATMOSPHERIC WATER GENERATOR",
+ "headline": "Water from the air, into your own tank",
+ "lead": "The A-9 takes moisture from room air, treats it in six stages and fills your storage tank: about 34 L a day at 26 °C and 60 % relative humidity. Wired to 120 V.",
+ "primary_cta": "Ask about the A-9",
+ "primary_cta_link": "contact-proposal",
+ "primary_cta_intent": "I want standard equipment|A-9",
+ "secondary_cta": {
+  "label": "Brochure, data sheet and manual",
+  "link": "a-9#documents"
+ },
+ "blocks": [
+  {
+   "type": "diagram",
+   "look": "winding-route",
+   "nav": "How it works",
+   "anchor": "process",
+   "h": "From room air to your storage tank",
+   "intro": "The A-9 cools the air below its dew point and collects the water that condenses. A pump then pushes it through six treatment stages into your tank.",
+   "stages": [
+    {
+     "t": "Air filter",
+     "icon": "softener",
+     "label": "Air",
+     "d": "A MERV 13 filter cleans the air drawn into the condensing unit."
+    },
+    {
+     "t": "Condensing unit",
+     "icon": "heat-exchanger",
+     "label": "Cool",
+     "d": "Cools the air below its dew point. A condensate pump lifts the water into the buffer tank."
+    },
+    {
+     "t": "Buffer tank",
+     "icon": "tank",
+     "label": "Buffer",
+     "d": "Welded stainless steel, about 6 L (1.6 US gal), with two float switches."
+    },
+    {
+     "t": "Booster pump",
+     "icon": "pump",
+     "label": "Pump",
+     "d": "A diaphragm pump sends the water through the treatment stages at up to 2.8 bar (40 psi)."
+    },
+    {
+     "t": "Filter package",
+     "icon": "carbon-filter",
+     "label": "1 to 4",
+     "d": "Sediment 5 µm, ultrafiltration 0.01 µm, KDF and activated carbon, post carbon: four cartridges in one header, changed together."
+    },
+    {
+     "t": "LED UV",
+     "icon": "uv",
+     "label": "5",
+     "d": "An LED ultraviolet module in the line, on whenever the unit is on."
+    },
+    {
+     "t": "Remineralisation",
+     "icon": "droplet",
+     "label": "6",
+     "d": "A mineral cartridge. Its maker states that it adds calcium, magnesium, sodium, potassium, iron and zinc."
+    },
+    {
+     "t": "Divert valve and your tank",
+     "icon": "valve",
+     "label": "Out",
+     "d": "Opens to fill your storage tank through a 1/4 in OD tube. A level sensor on your tank stops the fill when it is full."
+    }
+   ]
+  },
+  {
+   "type": "spec",
+   "look": "param-tiles",
+   "plate": {
+    "name": "A-9"
+   },
+   "nav": "Technical data",
+   "anchor": "data",
+   "h": "Technical data",
+   "caption": "Rated at 26 °C and 60 % RH",
+   "intro": "Figures are estimates for the stated conditions. Output follows the temperature and humidity of the air.",
+   "cols": [
+    "Item",
+    "Value",
+    "Basis"
+   ],
+   "rows": [
+    {
+     "p": "Water production",
+     "v": "34 L/day (9 US gal/day) at 26 °C, 60 % RH",
+     "m": "Condensing-unit rating; best output at 30 to 90 % RH",
+     "hl": true
+    },
+    {
+     "p": "Energy",
+     "v": "580 W nominal, about 630 W running; about 2.2 L/kWh",
+     "m": "Efficiency counted for the whole unit"
+    },
+    {
+     "p": "Supply",
+     "v": "120 V, 60 Hz, grounded; about 8.4 A full load",
+     "m": "Wired on site by an electrician; cord and plug on request"
+    },
+    {
+     "p": "Buffer storage",
+     "v": "About 6 L (1.6 US gal), stainless steel",
+     "m": "Estimate from CAD"
+    },
+    {
+     "p": "Delivery",
+     "v": "Up to 2.8 bar (40 psi); about 3.8 L/min to your tank",
+     "m": "Estimate; 1/4 in OD push-to-connect outlet"
+    },
+    {
+     "p": "Air temperature",
+     "v": "5 to 37 °C (41 to 98 °F)",
+     "m": "The condensing unit stops outside this window"
+    },
+    {
+     "p": "Size",
+     "v": "1,321 × 483 × 416 mm (52.0 × 19.0 × 16.4 in)",
+     "m": "Drawing; 25 cm clear on all sides"
+    },
+    {
+     "p": "Weight",
+     "v": "About 73 kg (160 lb) dry, 80 kg (175 lb) in service",
+     "m": "Estimate"
+    }
+   ],
+   "note": "Not certified to any drinking-water standard: test the water before drinking. Not listed by an electrical testing laboratory. Estimates are not guarantees of performance."
+  },
+  {
+   "type": "table",
+   "look": "spares-kit",
+   "nav": "Consumables",
+   "anchor": "consumables",
+   "h": "Consumables",
+   "intro": "Component makers' intervals; in continuous operation change the air filter every 3 months and all water filters at least once a year.",
+   "cols": [
+    "Item",
+    "Rating",
+    "Change every"
+   ],
+   "kit": [
+    "seal",
+    "cartridge",
+    "lamp",
+    "cartridge"
+   ],
+   "marks": [
+    "⌀",
+    "⟳"
+   ],
+   "key": false,
+   "rows": [
+    [
+     "Air filter",
+     "MERV 13",
+     "3 to 6 months"
+    ],
+    [
+     "Stages 1 to 4 package",
+     "5 µm, 0.01 µm, KDF and carbon, carbon",
+     "6 to 12 months, all four together"
+    ],
+    [
+     "Stage 5 LED UV module",
+     "LED, 24 V DC",
+     "7,000 hours"
+    ],
+    [
+     "Stage 6 mineral cartridge",
+     "Remineralisation",
+     "6 to 12 months"
+    ]
+   ]
+  },
+  {
+   "type": "grid",
+   "nav": "Where it fits",
+   "anchor": "fits",
+   "h": "Where it fits, and where it does not",
+   "intro": "A water source that needs only power: places with a 120 V supply and a storage tank but no well or mains, or where a second source is wanted.",
+   "items": [
+    {
+     "t": "Tiny, modular and portable homes",
+     "tag": "Fits",
+     "icon": "building",
+     "d": "Fills the house tank from the air. Site offices, cabins and shelters too."
+    },
+    {
+     "t": "Recreational vehicles (RVs), parked",
+     "tag": "Fits",
+     "icon": "tank",
+     "d": "Fills the onboard tank while parked. Not while moving."
+    },
+    {
+     "t": "Off-grid sites and homes",
+     "tag": "Fits",
+     "icon": "droplet",
+     "d": "A second source beside the mains, or the only one. Off grid it needs a 120 V inverter and about 15 kWh a day."
+    },
+    {
+     "t": "Not suitable",
+     "tag": "Not for",
+     "icon": "shield",
+     "d": "Outdoor or exposed installation. Places that freeze or flood. Air below 5 °C or above 37 °C. Drinking untested: not certified to any drinking-water standard."
+    }
+   ]
+  },
+  {
+   "type": "docs",
+   "nav": "Documents",
+   "anchor": "documents",
+   "h": "Brochure, data sheet and manual",
+   "key": 0,
+   "items": [
+    {
+     "t": "A-9 product brochure",
+     "file": "assets/docs/A-9_brochure.pdf",
+     "icon": "document",
+     "d": "Four pages: what it is, how it works, where it fits and the key figures. PDF, 2.0 MB, opens in a new tab."
+    },
+    {
+     "t": "A-9 data sheet",
+     "file": "assets/docs/A-9_data_sheet.pdf",
+     "icon": "binder",
+     "d": "Two pages: performance, electrical, controls, operating limits, dimensions, connections, consumables and materials. PDF, 1.8 MB."
+    },
+    {
+     "t": "A-9 operation and maintenance manual",
+     "file": "assets/docs/A-9_OM_manual.pdf",
+     "icon": "clipboard",
+     "d": "Installation, start-up, operation, the fault light, maintenance schedule, cleaning and decommissioning. PDF, 2.8 MB."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "nav": "FAQ",
+   "anchor": "faq",
+   "h": "Questions buyers ask",
+   "items": [
+    {
+     "q": "How much water will it make at my site?",
+     "a": "It depends on the air. 34 L a day is the condensing-unit rating at 26 °C and 60 % RH; plan for less in cool or dry months. Send your typical temperature and humidity and we reply with an estimate.",
+     "link": "contact-proposal",
+     "link_label": "Ask for an estimate",
+     "intent": "I want standard equipment|A-9"
+    },
+    {
+     "q": "Is the water drinkable?",
+     "a": "We drink the water ourselves, and have tested it in-house and through independent laboratories. The A-9 is not certified to any drinking-water standard, and the air, the filters and your own tank all affect the result, so test the water at your site before drinking it."
+    },
+    {
+     "q": "What do I need on site?",
+     "a": "A grounded 120 V, 60 Hz supply wired by a qualified electrician; an indoor, level, ventilated spot with 25 cm clear all round, on a floor a leak cannot damage; your own food-grade, vented storage tank with a 1/4 in tube to it; a drain for the drain line."
+    },
+    {
+     "q": "Does it come with a power cord?",
+     "a": "As standard the supply is wired on site through the main cord grip. A factory-wired cord and plug is available on request."
+    },
+    {
+     "q": "What maintenance does it need?",
+     "a": "Air filter every 3 to 6 months; the four-cartridge package and the mineral cartridge every 6 to 12 months; the LED UV module every 7,000 hours. A yearly clean with a food-grade hydrogen-peroxide cleaner, and before use after six months or more in storage."
+    },
+    {
+     "q": "Is there a warranty?",
+     "a": "Warranty terms on request."
+    },
+    {
+     "q": "When can I get one?",
+     "a": "Price and lead time on request: confirmed when you enquire.",
+     "link": "buying",
+     "link_label": "How buying works"
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "h": "Where to go next",
+   "items": [
+    "equipment",
+    "p-40",
+    "buying",
+    "contact-proposal"
+   ]
+  }
+ ],
+ "cta": {
+  "h": "Ask about the A-9",
+  "body": "Send us five facts and we will tell you plainly whether the A-9 fits. An engineer replies in writing with price and lead time.",
+  "button": "Ask about the A-9",
+  "link": "contact-proposal",
+  "intent": "I want standard equipment|A-9",
+  "include": [
+   "Where it will stand",
+   "Air temperature and humidity",
+   "Water you need a day",
+   "Your storage tank",
+   "Power: mains or inverter"
+  ],
+  "turnaround": "Confirmed when you enquire",
+  "returns": [
+   "Price and lead time",
+   "Questions on fit"
+  ]
+ },
+ "todo": [
+  "Equipment (2026-11-29): the page follows the A-9 data sheet AQ-A9-DS and brochure AQ-A9-BR, Rev A (November 2026), from the aerowell repository at 3e74ea9. The product is named \"Aquemi A-9\" (owner decision 2026-11-26): \"AeroWell\" appears nowhere; the page id aerowell became a-9. Tank Fill configuration only; Direct Feed is not offered and is not mentioned.",
+  "Documents: brochure, data sheet and the O&M manual AQ-A9-OM (customer documents, Rev A) are served from assets/docs/ and open from the Documents section. Keep them in step with the repository. The design brief and the pricing analysis are internal and are never published.",
+  "Figures are estimates: no complete unit has been tested against the production rating. 34 L/day is the condensing-unit maker's rating; running power, efficiency, flow to the tank, buffer volume and weights are calculated or catalogue figures. Replace with measured figures after a built unit is tested at the rating point.",
+  "Certification: none. The unit is not certified to any drinking-water standard and not listed by an electrical testing laboratory; the page says both. No NSF or UL claim (owner decision). No lab water-quality results are published.",
+  "Warranty: the draft terms in the repository await review by a lawyer licensed in Ontario; until then the page, like the data sheet, says \"warranty terms on request\".",
+  "Hero (2026-11-29): the owner's product render (docs/renders, cut to its bounds as assets/renders/a-9.webp) is the hero figure on the Flow mist ground; the stainless stand with legs in it is for the image only and is not part of the product. Regenerate when the render changes.",
+  "Price and lead time: on request only."
+ ],
+ "facts": [
+  {
+   "v": "34 L/day",
+   "l": "Water · 9 US gal/day at 26 °C, 60 % RH · condensing-unit rating"
+  },
+  {
+   "v": "6",
+   "l": "Water stages · four filters, LED UV, remineralisation · after a MERV 13 air filter"
+  },
+  {
+   "v": "580 W",
+   "l": "Nominal power · about 630 W for the whole unit running · 120 V"
+  },
+  {
+   "v": "On request",
+   "l": "Price and lead time · confirmed when you enquire"
+  }
+ ],
+ "figure": {
+  "photo": "assets/renders/a-9.webp",
+  "alt": "Rendering of the A-9 atmospheric water generator: the condensing unit, filter package, stainless buffer tank and control panel on a long sheet-metal base"
+ }
+}

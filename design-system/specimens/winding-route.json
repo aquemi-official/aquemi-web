@@ -650,9 +650,9 @@
    "page": "aerowell",
    "slot": 0,
    "h": "How air becomes water",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-29",
    "commit": "7a69563",
    "hash": "db15dc9527",
    "block": {
@@ -748,6 +748,74 @@
       "spot": "storage-tank",
       "label": "Out",
       "d": "Low-mineral water, checked with a handheld TDS meter. A check valve keeps it from flowing back."
+     }
+    ]
+   }
+  },
+  {
+   "page": "a-9",
+   "slot": 0,
+   "h": "From room air to your storage tank",
+   "status": "live",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "commit": "e49c9b0",
+   "hash": "e370c0101f",
+   "block": {
+    "type": "diagram",
+    "look": "winding-route",
+    "nav": "How it works",
+    "anchor": "process",
+    "h": "From room air to your storage tank",
+    "intro": "The A-9 cools the air below its dew point and collects the water that condenses. A pump then pushes it through six treatment stages into your tank.",
+    "stages": [
+     {
+      "t": "Air filter",
+      "icon": "softener",
+      "label": "Air",
+      "d": "A MERV 13 filter cleans the air drawn into the condensing unit."
+     },
+     {
+      "t": "Condensing unit",
+      "icon": "heat-exchanger",
+      "label": "Cool",
+      "d": "Cools the air below its dew point. A condensate pump lifts the water into the buffer tank."
+     },
+     {
+      "t": "Buffer tank",
+      "icon": "tank",
+      "label": "Buffer",
+      "d": "Welded stainless steel, about 6 L (1.6 US gal), with two float switches."
+     },
+     {
+      "t": "Booster pump",
+      "icon": "pump",
+      "label": "Pump",
+      "d": "A diaphragm pump sends the water through the treatment stages at up to 2.8 bar (40 psi)."
+     },
+     {
+      "t": "Filter package",
+      "icon": "carbon-filter",
+      "label": "1 to 4",
+      "d": "Sediment 5 µm, ultrafiltration 0.01 µm, KDF and activated carbon, post carbon: four cartridges in one header, changed together."
+     },
+     {
+      "t": "LED UV",
+      "icon": "uv",
+      "label": "5",
+      "d": "An LED ultraviolet module in the line, on whenever the unit is on."
+     },
+     {
+      "t": "Remineralisation",
+      "icon": "droplet",
+      "label": "6",
+      "d": "A mineral cartridge. Its maker states that it adds calcium, magnesium, sodium, potassium, iron and zinc."
+     },
+     {
+      "t": "Divert valve and your tank",
+      "icon": "valve",
+      "label": "Out",
+      "d": "Opens to fill your storage tank through a 1/4 in OD tube. A level sensor on your tank stops the fill when it is full."
      }
     ]
    }
