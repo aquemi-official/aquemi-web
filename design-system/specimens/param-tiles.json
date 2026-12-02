@@ -919,6 +919,77 @@
     ],
     "note": "Not certified to any drinking-water standard: test the water before drinking. Not listed by an electrical testing laboratory. Estimates are not guarantees of performance."
    }
+  },
+  {
+   "page": "p-80",
+   "slot": 1,
+   "h": "Technical data",
+   "status": "live",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "commit": "9910755",
+   "hash": "8d6fdd6f29",
+   "block": {
+    "type": "spec",
+    "look": "param-tiles",
+    "plate": {
+     "name": "P-80"
+    },
+    "nav": "Technical data",
+    "anchor": "data",
+    "h": "Technical data",
+    "caption": "Design values",
+    "intro": "Performance figures are estimates for the stated conditions. Output follows water temperature, not tap pressure.",
+    "cols": [
+     "Item",
+     "Value",
+     "Basis"
+    ],
+    "rows": [
+     {
+      "p": "Product flow",
+      "v": "6.3 L/min at 25 °C; 4.7 L/min at 5 °C",
+      "m": "Estimate; two new elements, flush valve closed",
+      "hl": true
+     },
+     {
+      "p": "Recovery",
+      "v": "31 to 42 %, set by the pump and the fixed orifice",
+      "m": "Estimate; not adjustable"
+     },
+     {
+      "p": "Membranes",
+      "v": "Two 4040 elements in series, 98.5 % salt rejection",
+      "m": "Maker's rating"
+     },
+     {
+      "p": "Pump and power",
+      "v": "15 L/min rotary vane pump, 1/2 hp motor; 120 V, 60 Hz, 15 A circuit",
+      "m": "Motor 7.0 A; low-pressure cut-out on the feed"
+     },
+     {
+      "p": "Feed water",
+      "v": "Treated mains, 15 L/min at 2.1 to 5.5 bar, 4.4 to 37.8 °C",
+      "m": "No frost; silt density index below 5"
+     },
+     {
+      "p": "Connections",
+      "v": "Three 3/4 in garden-hose threads: feed, product, concentrate",
+      "m": "Drawing"
+     },
+     {
+      "p": "Size",
+      "v": "1,394 mm high × 609 wide × 651 deep (54.9 × 24.0 × 25.6 in)",
+      "m": "Drawing; handle at 1,286 mm"
+     },
+     {
+      "p": "Mass",
+      "v": "About 70 kg dry, 95 kg with water",
+      "m": "Estimate; holds about 25 L"
+     }
+    ],
+    "note": "Not designed or certified for drinking water. Estimates are not guarantees of performance."
+   }
   }
  ]
 }

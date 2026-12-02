@@ -819,6 +819,68 @@
      }
     ]
    }
+  },
+  {
+   "page": "p-80",
+   "slot": 0,
+   "h": "Four stages and a pump between tap and job",
+   "status": "live",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "commit": "9910755",
+   "hash": "4300df74d7",
+   "block": {
+    "type": "diagram",
+    "look": "winding-route",
+    "nav": "How it works",
+    "anchor": "process",
+    "h": "Four stages and a pump between tap and job",
+    "intro": "The cart filters the feed, raises its pressure with the pump and passes it through two membranes and a resin cartridge. Three 3/4 in garden-hose connections: feed, product and waste.",
+    "stages": [
+     {
+      "t": "Feed hose",
+      "spot": "pretreatment",
+      "label": "In",
+      "d": "A hose tap that delivers 15 L/min at 2.1 bar (30 psi) or more; a pressure regulator above 5.5 bar."
+     },
+     {
+      "t": "Sediment filter",
+      "spot": "pretreatment",
+      "label": "1",
+      "d": "5 µm, in a 10 × 2.5 in housing. Catches sand, rust and silt before the carbon, the pump and the membranes."
+     },
+     {
+      "t": "Catalytic carbon block",
+      "spot": "pretreatment",
+      "label": "2",
+      "d": "20 × 4.5 in housing. Removes chlorine and chloramine, which would damage the membranes."
+     },
+     {
+      "t": "Booster pump",
+      "icon": "pump",
+      "label": "Pump",
+      "d": "A 303 stainless rotary vane pump on a 1/2 hp washdown-duty motor feeds the membranes at a steady 15 L/min, whatever the tap pressure."
+     },
+     {
+      "t": "Reverse osmosis",
+      "spot": "ro-skid",
+      "label": "3",
+      "d": "Two 4040 elements in series, in 304 stainless housings. Concentrate leaves through a fixed 3.2 mm orifice, always open; a ball valve flushes."
+     },
+     {
+      "t": "Mixed-bed deionization",
+      "spot": "edi-stack",
+      "label": "4",
+      "d": "20 × 4.5 in housing, after a check valve. Design target: 0 ppm TDS reading at the outlet while the resin has capacity."
+     },
+     {
+      "t": "Product hose",
+      "spot": "storage-tank",
+      "label": "Out",
+      "d": "Low-mineral water, checked with a handheld TDS meter. Plan for about two litres of waste for each litre of product."
+     }
+    ]
+   }
   }
  ]
 }

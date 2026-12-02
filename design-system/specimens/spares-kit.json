@@ -241,6 +241,62 @@
      ]
     ]
    }
+  },
+  {
+   "page": "p-80",
+   "slot": 2,
+   "h": "Consumables",
+   "status": "live",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "commit": "9910755",
+   "hash": "6d06a19c93",
+   "block": {
+    "type": "table",
+    "look": "spares-kit",
+    "nav": "Consumables",
+    "anchor": "consumables",
+    "h": "Consumables",
+    "intro": "Makers' published figures; life depends on your feed water.",
+    "cols": [
+     "Stage",
+     "Size",
+     "Estimated life"
+    ],
+    "kit": [
+     "cartridge",
+     "cartridge",
+     "membrane",
+     "cartridge"
+    ],
+    "marks": [
+     "⌀",
+     "⟳"
+    ],
+    "key": false,
+    "rows": [
+     [
+      "1 · Sediment filter",
+      "10 × 2.5 in, 5 µm",
+      "Change on pressure drop"
+     ],
+     [
+      "2 · Carbon block",
+      "20 × 4.5 in",
+      "No confirmed figure from its maker; ask us"
+     ],
+     [
+      "3 · RO elements",
+      "Two 4040",
+      "No life figure from their maker"
+     ],
+     [
+      "4 · DI resin",
+      "20 × 4.5 in",
+      "25,700 L at 5 ppm"
+     ]
+    ]
+   }
   }
  ]
 }

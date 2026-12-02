@@ -1,28 +1,84 @@
 {
  "id": "p-80",
  "section": "Equipment",
- "nav_label": "P-80",
- "title": "P-80: in design | Aquemi",
- "meta": "The Aquemi P-80 is in design. Its datasheet follows the first unit. Ask for price and lead time.",
- "path": "/equipment/p-80/",
- "eyebrow": "EQUIPMENT · P-80 · IN DESIGN",
- "headline": "P-80: in design",
- "lead": "[P-80: what it is, two sentences]. The P-80 is in design; its datasheet follows the first unit.",
+ "nav_label": "P-80 portable pure-water cart",
+ "title": "P-80 portable pure-water cart: pump-fed RO and DI | Aquemi",
+ "meta": "The Aquemi P-80 is a portable RO/DI cart with a 120 V booster pump: sediment, catalytic carbon, two 4040 RO elements in series and mixed-bed DI on a wheeled aluminium frame. About 6.3 L/min at 25 °C.",
+ "path": "/products/p-80/",
+ "eyebrow": "PRODUCTS · P-80 · PORTABLE RO/DI CART WITH BOOSTER PUMP",
+ "headline": "More low-mineral water, made where the job is",
+ "lead": "Two reverse-osmosis membranes, a booster pump and deionization on one cart. Connect a garden hose, plug in and switch on. The pump sets the pressure, so a weak tap does not slow it.",
  "primary_cta": "Ask about the P-80",
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I want standard equipment|P-80",
  "secondary_cta": {
-  "label": "All equipment",
-  "link": "equipment"
+  "label": "Brochure and data sheet",
+  "link": "p-80#documents"
  },
  "blocks": [
   {
+   "type": "diagram",
+   "look": "winding-route",
+   "nav": "How it works",
+   "anchor": "process",
+   "h": "Four stages and a pump between tap and job",
+   "intro": "The cart filters the feed, raises its pressure with the pump and passes it through two membranes and a resin cartridge. Three 3/4 in garden-hose connections: feed, product and waste.",
+   "stages": [
+    {
+     "t": "Feed hose",
+     "spot": "pretreatment",
+     "label": "In",
+     "d": "A hose tap that delivers 15 L/min at 2.1 bar (30 psi) or more; a pressure regulator above 5.5 bar."
+    },
+    {
+     "t": "Sediment filter",
+     "spot": "pretreatment",
+     "label": "1",
+     "d": "5 µm, in a 10 × 2.5 in housing. Catches sand, rust and silt before the carbon, the pump and the membranes."
+    },
+    {
+     "t": "Catalytic carbon block",
+     "spot": "pretreatment",
+     "label": "2",
+     "d": "20 × 4.5 in housing. Removes chlorine and chloramine, which would damage the membranes."
+    },
+    {
+     "t": "Booster pump",
+     "icon": "pump",
+     "label": "Pump",
+     "d": "A 303 stainless rotary vane pump on a 1/2 hp washdown-duty motor feeds the membranes at a steady 15 L/min, whatever the tap pressure."
+    },
+    {
+     "t": "Reverse osmosis",
+     "spot": "ro-skid",
+     "label": "3",
+     "d": "Two 4040 elements in series, in 304 stainless housings. Concentrate leaves through a fixed 3.2 mm orifice, always open; a ball valve flushes."
+    },
+    {
+     "t": "Mixed-bed deionization",
+     "spot": "edi-stack",
+     "label": "4",
+     "d": "20 × 4.5 in housing, after a check valve. Design target: 0 ppm TDS reading at the outlet while the resin has capacity."
+    },
+    {
+     "t": "Product hose",
+     "spot": "storage-tank",
+     "label": "Out",
+     "d": "Low-mineral water, checked with a handheld TDS meter. Plan for about two litres of waste for each litre of product."
+    }
+   ]
+  },
+  {
    "type": "spec",
+   "look": "param-tiles",
+   "plate": {
+    "name": "P-80"
+   },
    "nav": "Technical data",
    "anchor": "data",
    "h": "Technical data",
-   "caption": "To be confirmed",
-   "intro": "Each row is filled from the datasheet when the first unit is drawn and tested. Nothing here is a design value yet.",
+   "caption": "Design values",
+   "intro": "Performance figures are estimates for the stated conditions. Output follows water temperature, not tap pressure.",
    "cols": [
     "Item",
     "Value",
@@ -30,32 +86,148 @@
    ],
    "rows": [
     {
-     "p": "Capacity",
-     "v": "[P-80 capacity, with its unit]",
-     "m": "Datasheet"
+     "p": "Product flow",
+     "v": "6.3 L/min at 25 °C; 4.7 L/min at 5 °C",
+     "m": "Estimate; two new elements, flush valve closed",
+     "hl": true
     },
     {
-     "p": "Feed and utilities",
-     "v": "[P-80 feed and utilities]",
-     "m": "Datasheet"
+     "p": "Recovery",
+     "v": "31 to 42 %, set by the pump and the fixed orifice",
+     "m": "Estimate; not adjustable"
+    },
+    {
+     "p": "Membranes",
+     "v": "Two 4040 elements in series, 98.5 % salt rejection",
+     "m": "Maker's rating"
+    },
+    {
+     "p": "Pump and power",
+     "v": "15 L/min rotary vane pump, 1/2 hp motor; 120 V, 60 Hz, 15 A circuit",
+     "m": "Motor 7.0 A; low-pressure cut-out on the feed"
+    },
+    {
+     "p": "Feed water",
+     "v": "Treated mains, 15 L/min at 2.1 to 5.5 bar, 4.4 to 37.8 °C",
+     "m": "No frost; silt density index below 5"
     },
     {
      "p": "Connections",
-     "v": "[P-80 connections]",
+     "v": "Three 3/4 in garden-hose threads: feed, product, concentrate",
      "m": "Drawing"
     },
     {
-     "p": "Size and mass",
-     "v": "[P-80 size and mass]",
-     "m": "Drawing"
+     "p": "Size",
+     "v": "1,394 mm high × 609 wide × 651 deep (54.9 × 24.0 × 25.6 in)",
+     "m": "Drawing; handle at 1,286 mm"
     },
     {
-     "p": "Materials",
-     "v": "[P-80 wetted and frame materials]",
-     "m": "Drawing"
+     "p": "Mass",
+     "v": "About 70 kg dry, 95 kg with water",
+     "m": "Estimate; holds about 25 L"
     }
    ],
-   "note": "Design values are not guarantees of performance. No certification or listing at this date."
+   "note": "Not designed or certified for drinking water. Estimates are not guarantees of performance."
+  },
+  {
+   "type": "table",
+   "look": "spares-kit",
+   "nav": "Consumables",
+   "anchor": "consumables",
+   "h": "Consumables",
+   "intro": "Makers' published figures; life depends on your feed water.",
+   "cols": [
+    "Stage",
+    "Size",
+    "Estimated life"
+   ],
+   "kit": [
+    "cartridge",
+    "cartridge",
+    "membrane",
+    "cartridge"
+   ],
+   "marks": [
+    "⌀",
+    "⟳"
+   ],
+   "key": false,
+   "rows": [
+    [
+     "1 · Sediment filter",
+     "10 × 2.5 in, 5 µm",
+     "Change on pressure drop"
+    ],
+    [
+     "2 · Carbon block",
+     "20 × 4.5 in",
+     "No confirmed figure from its maker; ask us"
+    ],
+    [
+     "3 · RO elements",
+     "Two 4040",
+     "No life figure from their maker"
+    ],
+    [
+     "4 · DI resin",
+     "20 × 4.5 in",
+     "25,700 L at 5 ppm"
+    ]
+   ]
+  },
+  {
+   "type": "grid",
+   "nav": "Where it fits",
+   "anchor": "fits",
+   "h": "Where it fits, and where it does not",
+   "intro": "Jobs that need about five to six litres a minute of low-mineral water at a place with a hose tap, a power outlet and a drain.",
+   "items": [
+    {
+     "t": "Window cleaning and solar panels",
+     "tag": "Fits",
+     "icon": "droplet",
+     "d": "Rinse water for water-fed poles; wash water for larger arrays."
+    },
+    {
+     "t": "Vehicle, fleet and boat final rinse",
+     "tag": "Fits",
+     "icon": "valve",
+     "d": "Spot-free rinse for cars, trucks and fleets, and at the slip."
+    },
+    {
+     "t": "Fill and top-up",
+     "tag": "Fits",
+     "icon": "tank",
+     "d": "Battery and coolant top-up, closed heating and chilled-water loop fill, pressure-washer and steam-cleaner feed."
+    },
+    {
+     "t": "Not suitable",
+     "tag": "Not for",
+     "icon": "shield",
+     "d": "Drinking water. Laboratory water grades. Dental units, autoclaves and sterilizers. Dialysis and pharmaceutical Purified Water. Continuous production duty."
+    }
+   ]
+  },
+  {
+   "type": "docs",
+   "nav": "Documents",
+   "anchor": "documents",
+   "h": "Brochure and data sheet",
+   "key": 0,
+   "items": [
+    {
+     "t": "P-80 product brochure",
+     "file": "assets/docs/P-80_brochure.pdf",
+     "icon": "document",
+     "d": "Four pages: what it is, how it works, where it fits and the key figures. PDF, 2.9 MB, opens in a new tab."
+    },
+    {
+     "t": "P-80 data sheet",
+     "file": "assets/docs/P-80_data_sheet.pdf",
+     "icon": "binder",
+     "d": "Two pages: estimated flows by water temperature, feed limits, connections, dimensions, materials, consumables and warranty. PDF, 1.9 MB."
+    }
+   ]
   },
   {
    "type": "faq",
@@ -64,22 +236,38 @@
    "h": "Questions buyers ask",
    "items": [
     {
+     "q": "How is it different from the P-40?",
+     "a": "A booster pump and a second membrane. The P-40 runs on tap pressure alone; the P-80 pumps 15 L/min through two elements, so it makes about half as much again and holds its output on a weak tap, at the cost of a power outlet and about 40 kg more.",
+     "link": "p-40",
+     "link_label": "See the P-40"
+    },
+    {
+     "q": "Is the water drinkable?",
+     "a": "No. The P-80 is not designed or certified for drinking water. For water made from the air, see the A-9.",
+     "link": "a-9",
+     "link_label": "See the A-9"
+    },
+    {
+     "q": "What do I need on site?",
+     "a": "A hose tap that delivers 15 L/min at 2.1 bar or more (a regulator above 5.5 bar), a 120 V, 15 A outlet, three garden hoses, a drain for the waste hose and a handheld TDS meter to check the outlet. Hoses, regulator and meter are available as accessories."
+    },
+    {
+     "q": "What if the tap cannot keep up?",
+     "a": "The pump draws 15 L/min. On a tap that cannot deliver it, the low-pressure switch on the feed stops the pump, and lets it restart when pressure returns."
+    },
+    {
+     "q": "What ships with the cart?",
+     "a": "Two new membrane elements and a cartridge set, packed separately. Hoses, the TDS meter and the pressure regulator are sold separately."
+    },
+    {
+     "q": "Is there a warranty?",
+     "a": "A 12-month limited warranty. Cartridges and the membrane elements are consumables and are not covered. Full terms on request."
+    },
+    {
      "q": "When can I get one?",
-     "a": "The first units are built to order with a longer lead time while we complete the design and test the first unit. Price and lead time: confirmed when you enquire.",
+     "a": "Lead time about 4 weeks. Price on request: confirmed when you enquire.",
      "link": "buying",
      "link_label": "How buying works"
-    },
-    {
-     "q": "What will the datasheet cover?",
-     "a": "Capacity with its basis, feed and utilities, connections, size and mass, materials, consumables and what each figure rests on: a drawing, a maker's rating, a calculation or a measurement.",
-     "link": "p-40#data",
-     "link_label": "See the P-40's"
-    },
-    {
-     "q": "Is it for pharmaceutical water?",
-     "a": "No. Standard equipment is not designed or certified for pharmaceutical, dialysis or laboratory water grades. For Purified Water, see EMI.",
-     "link": "emi",
-     "link_label": "See EMI"
     }
    ]
   },
@@ -96,24 +284,50 @@
  ],
  "cta": {
   "h": "Ask about the P-80",
-  "body": "Tell us where it will work. An engineer replies in writing with what we can say today, and the datasheet when it exists.",
+  "body": "Send us five facts and we will tell you plainly whether the P-80 fits the job. An engineer replies in writing with price and lead time.",
   "button": "Ask about the P-80",
   "link": "contact-proposal",
   "intent": "I want standard equipment|P-80",
   "include": [
-   "Where and how it will be used",
-   "Feed water or site conditions, if known",
-   "How many units, and when"
+   "Feed TDS and hardness",
+   "Tap pressure and flow",
+   "Flow you need",
+   "Water quality you need",
+   "Hours of use per day"
   ],
   "turnaround": "Confirmed when you enquire",
   "returns": [
-   "What we can say today",
-   "Lead time for the first units",
-   "The datasheet, when it exists"
+   "Price and lead time",
+   "Questions on fit"
   ]
  },
  "todo": [
-  "Equipment (2026-11-23): stub page. The repository aquemi-official/p-80 holds only a README; every fact is a placeholder. Write what the P-80 is, what it is for and who buys it, then the datasheet rows, then a drawing or photograph for the hero (assets/illustrations/p-80.png).",
-  "Lead time and price for the first units ([product lead time, weeks])."
- ]
+  "Equipment (2026-12-01): the page follows the P-80 data sheet AQ-P80-DS and brochure AQ-P80-BR, Rev A (November 2026), from the p-80 repository at f40b895. The P-80 was derived from the P-40 on 2026-11-29: two 4040 elements in series, a 120 V booster pump, 20 in carbon and DI housings, a control panel with on/off switch, low-pressure cut-out and gauge.",
+  "Documents: the brochure and data sheet are served from assets/docs/ and open from the Documents section. Keep them in step with the repository. The repository has no design brief, pricing analysis or warranty draft of its own; the warranty line repeats the data sheet's short form.",
+  "Figures are estimates: no unit has been built or tested. Product flow, recovery, concentrate flow, weights and cartridge life are calculated; the membrane, pump, motor and resin ratings are makers' figures. Replace with measured figures after the first unit.",
+  "Hero (2026-12-01): the product render (docs/renders/Aquemi_P-80_render_cutout.png, cut to its bounds as assets/renders/p-80.webp) is the hero figure on the Flow mist ground; the technical-data tiles carry a P-80 nameplate. Regenerate when the CAD changes.",
+  "Lead time about 4 weeks and price on request, as on the data sheet."
+ ],
+ "facts": [
+  {
+   "v": "6.3 L/min",
+   "l": "Product flow · 25 °C water, flush valve closed · estimate"
+  },
+  {
+   "v": "2",
+   "l": "Membranes · two 4040 elements in series, after sediment and carbon"
+  },
+  {
+   "v": "120 V",
+   "l": "Power · 1/2 hp booster pump on a 15 A household circuit"
+  },
+  {
+   "v": "About 4 weeks",
+   "l": "Lead time · price on request"
+  }
+ ],
+ "figure": {
+  "photo": "assets/renders/p-80.webp",
+  "alt": "Rendering of the P-80 portable pure-water cart: two stainless RO vessels, two tall filter housings and the pump on a wheeled aluminium frame with a pull handle and a control panel"
+ }
 }
