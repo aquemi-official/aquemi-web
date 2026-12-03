@@ -1,28 +1,72 @@
 {
  "id": "dosing-tank",
  "section": "Equipment",
- "nav_label": "Dosing tank",
- "title": "dosing tank: in design | Aquemi",
- "meta": "The Aquemi dosing tank is in design. Its datasheet follows the first unit. Ask for price and lead time.",
- "path": "/equipment/dosing-tank/",
- "eyebrow": "EQUIPMENT · DOSING TANK · IN DESIGN",
- "headline": "dosing tank: in design",
- "lead": "[dosing tank: what it is, two sentences]. The dosing tank is in design; its datasheet follows the first unit.",
+ "nav_label": "Dosing tank chemical dosing station",
+ "title": "Dosing tank: chemical dosing station for RO systems | Aquemi",
+ "meta": "The Aquemi dosing tank is a 100 L polyethylene solution tank with a digital diaphragm dosing pump on top, for metering sodium metabisulfite or caustic solution into an RO feed line: 2.5 mL/h to 7.5 L/h at up to 10 bar.",
+ "path": "/products/dosing-tank/",
+ "eyebrow": "PRODUCTS · DOSING TANK · CHEMICAL DOSING STATION",
+ "headline": "A steady dose from one ready-built unit",
+ "lead": "A 100 L tank with a dosing pump on top. Fill it, connect one tube to the RO feed line and plug in. It doses metabisulfite or caustic at a set rate or on signal.",
  "primary_cta": "Ask about the dosing tank",
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I want standard equipment|Dosing tank",
  "secondary_cta": {
-  "label": "All equipment",
-  "link": "equipment"
+  "label": "Brochure and data sheet",
+  "link": "dosing-tank#documents"
  },
  "blocks": [
   {
+   "type": "diagram",
+   "look": "winding-route",
+   "nav": "How it works",
+   "anchor": "process",
+   "h": "From the tank to the feed line",
+   "intro": "One chemical per station. The pump draws solution from the tank and meters it into the dosed line; relief and vent flows return to the tank.",
+   "stages": [
+    {
+     "t": "Solution tank",
+     "icon": "tank",
+     "label": "Tank",
+     "d": "100 L of polyethylene with a level scale moulded into the wall and a 5-1/2 in threaded fill lid."
+    },
+    {
+     "t": "Foot valve and level switch",
+     "icon": "gauge",
+     "label": "Level",
+     "d": "Inside the tank. First step: a low-level warning. Second step: the pump stops and signals empty."
+    },
+    {
+     "t": "Dosing pump",
+     "icon": "pump",
+     "label": "Pump",
+     "d": "A diaphragm pump on a stepper motor, 2.5 mL/h to 7.5 L/h, set on the display or driven by a 4-20 mA or pulse signal."
+    },
+    {
+     "t": "Relief valve",
+     "icon": "valve",
+     "label": "Relief",
+     "d": "Adjustable up to 10 bar. If the line is blocked it opens and drains the flow straight back into the tank."
+    },
+    {
+     "t": "Injection valve",
+     "icon": "droplet",
+     "label": "Out",
+     "d": "1/2 in NPT, supplied loose with tubing, for the dosing point on the RO feed line."
+    }
+   ]
+  },
+  {
    "type": "spec",
+   "look": "param-tiles",
+   "plate": {
+    "name": "Dosing tank"
+   },
    "nav": "Technical data",
    "anchor": "data",
    "h": "Technical data",
-   "caption": "To be confirmed",
-   "intro": "Each row is filled from the datasheet when the first unit is drawn and tested. Nothing here is a design value yet.",
+   "caption": "Makers' figures",
+   "intro": "Pump and tank figures are their makers' ratings; mass figures are estimates.",
    "cols": [
     "Item",
     "Value",
@@ -30,32 +74,136 @@
    ],
    "rows": [
     {
-     "p": "Capacity",
-     "v": "[dosing tank capacity, with its unit]",
-     "m": "Datasheet"
+     "p": "Dosing flow",
+     "v": "2.5 mL/h to 7.5 L/h, 1:3000 turn-down",
+     "m": "Pump maker's rating; repeatability 1 %",
+     "hl": true
     },
     {
-     "p": "Feed and utilities",
-     "v": "[dosing tank feed and utilities]",
-     "m": "Datasheet"
+     "p": "Pressure",
+     "v": "Up to 10 bar (145 psi) at the dosing point",
+     "m": "Relief valve set on site; pump rated 16 bar"
     },
     {
-     "p": "Connections",
-     "v": "[dosing tank connections]",
-     "m": "Drawing"
+     "p": "Control",
+     "v": "Manual rate, pulse or 0/4-20 mA; external stop; two-step tank level",
+     "m": "Outputs: 4-20 mA actual flow, two relays"
     },
     {
-     "p": "Size and mass",
-     "v": "[dosing tank size and mass]",
-     "m": "Drawing"
+     "p": "Power",
+     "v": "100 to 240 V, 50/60 Hz, 24 W; 1.5 m cord with a 120 V plug",
+     "m": "Pump enclosure IP65 / Type 4X"
     },
     {
-     "p": "Materials",
-     "v": "[dosing tank wetted and frame materials]",
-     "m": "Drawing"
+     "p": "Tank",
+     "v": "100 L (26 US gal) high-density polyethylene; 5-1/2 in lid",
+     "m": "Resin listed to NSF/ANSI 61"
+    },
+    {
+     "p": "Solution",
+     "v": "Metabisulfite or caustic, one per station; up to 1.5 specific gravity",
+     "m": "0 to 45 °C; heavier solutions on request"
+    },
+    {
+     "p": "Size",
+     "v": "919 mm high, 457 mm across (36.2 × 18.0 in)",
+     "m": "Drawing; stands on 0.5 × 0.5 m of floor"
+    },
+    {
+     "p": "Mass",
+     "v": "About 11 kg empty, 111 kg full of water",
+     "m": "Estimate"
     }
    ],
-   "note": "Design values are not guarantees of performance. No certification or listing at this date."
+   "note": "Nothing has been built or tested. Estimates are not guarantees of performance."
+  },
+  {
+   "type": "table",
+   "nav": "Sizing",
+   "anchor": "sizing",
+   "h": "How long a tank lasts",
+   "intro": "Dose rate in L/h is feed flow in m³/h times the dose in mg/L, divided by the solution strength in g/L.",
+   "cols": [
+    "Dose rate",
+    "A full 100 L tank lasts"
+   ],
+   "rows": [
+    [
+     "0.05 L/h",
+     "83 days"
+    ],
+    [
+     "0.1 L/h",
+     "42 days"
+    ],
+    [
+     "0.5 L/h",
+     "8 days"
+    ],
+    [
+     "1.0 L/h",
+     "4 days"
+    ],
+    [
+     "7.5 L/h, the pump maximum",
+     "13 hours"
+    ]
+   ],
+   "note": "Example: a 10 US gpm feed at 3 mg/L of metabisulfite from a 10 % solution needs about 0.07 L/h. Metabisulfite solution loses strength in contact with air. Mix batches that will be used within the solution's working life rather than filling the tank."
+  },
+  {
+   "type": "grid",
+   "nav": "Where it fits",
+   "anchor": "fits",
+   "h": "Where it fits, and where it does not",
+   "intro": "RO membranes need chlorine removed from their feed water, and some systems need the pH raised. Both jobs come down to a small, steady flow of solution.",
+   "items": [
+    {
+     "t": "Dechlorination",
+     "tag": "Fits",
+     "icon": "shield",
+     "d": "Sodium metabisulfite dosing to remove chlorine ahead of the membranes."
+    },
+    {
+     "t": "pH adjustment",
+     "tag": "Fits",
+     "icon": "droplet",
+     "d": "Caustic (sodium hydroxide) dosing to raise pH ahead of or between RO passes."
+    },
+    {
+     "t": "In step with the plant",
+     "tag": "Fits",
+     "icon": "cpu",
+     "d": "The dose follows a 4-20 mA or pulse signal from the RO controller or a flow meter, or runs at a fixed rate."
+    },
+    {
+     "t": "Not suitable",
+     "tag": "Not for",
+     "icon": "shield",
+     "d": "Two chemicals in one tank. Acids, sodium hypochlorite or solvents without a materials review. Liquids above 45 °C, slurries, or hazardous areas."
+    }
+   ]
+  },
+  {
+   "type": "docs",
+   "nav": "Documents",
+   "anchor": "documents",
+   "h": "Brochure and data sheet",
+   "key": 0,
+   "items": [
+    {
+     "t": "Dosing tank product brochure",
+     "file": "assets/docs/Dosing_Tank_brochure.pdf",
+     "icon": "document",
+     "d": "Two pages: what it does, the four parts, control and the two chemicals. PDF, 0.8 MB, opens in a new tab."
+    },
+    {
+     "t": "Dosing tank data sheet",
+     "file": "assets/docs/Dosing_Tank_data_sheet.pdf",
+     "icon": "binder",
+     "d": "Two pages: dosing, control and power, tank, operating limits, dimensions, wetted materials and connections. PDF, 0.5 MB."
+    }
+   ]
   },
   {
    "type": "faq",
@@ -64,22 +212,36 @@
    "h": "Questions buyers ask",
    "items": [
     {
+     "q": "Can one station dose both chemicals?",
+     "a": "No. Each station is built and labelled for one chemical: metabisulfite or caustic. The same materials serve both, but never put the two in one tank, and never add acid to a metabisulfite tank. Tell us which chemical and at what strength when you order."
+    },
+    {
+     "q": "How do I size the dose?",
+     "a": "Dose rate in L/h is feed flow in m³/h times the dose in mg/L, divided by the solution strength in g/L. Send us the feed flow, the dose and the strength and we check it against the pump's range.",
+     "link": "dosing-tank#sizing",
+     "link_label": "See the sizing table"
+    },
+    {
+     "q": "What do I need on site?",
+     "a": "A level floor space of 0.5 × 0.5 m near the dosing point, a 120 V outlet, a 1/2 in NPT female connection on the line to be dosed, the chemical solution, a control signal from the RO system if the dose is to follow flow, and spill containment where site rules call for it."
+    },
+    {
+     "q": "What is included?",
+     "a": "The tank with the pump, relief valve, foot valve with level switch, injection valve and tubing. The chemical, spill containment and the signal cable are not included."
+    },
+    {
+     "q": "What if the dosed line is at low pressure?",
+     "a": "The pump needs the dosing point at least 1 bar above the tank. On a line below about 1 bar, add a back-pressure valve; ask us."
+    },
+    {
+     "q": "Is there a warranty?",
+     "a": "Warranty terms on request."
+    },
+    {
      "q": "When can I get one?",
-     "a": "The first units are built to order with a longer lead time while we complete the design and test the first unit. Price and lead time: confirmed when you enquire.",
+     "a": "Price and lead time on request: confirmed when you enquire.",
      "link": "buying",
      "link_label": "How buying works"
-    },
-    {
-     "q": "What will the datasheet cover?",
-     "a": "Capacity with its basis, feed and utilities, connections, size and mass, materials, consumables and what each figure rests on: a drawing, a maker's rating, a calculation or a measurement.",
-     "link": "p-40#data",
-     "link_label": "See the P-40's"
-    },
-    {
-     "q": "Is it for pharmaceutical water?",
-     "a": "No. Standard equipment is not designed or certified for pharmaceutical, dialysis or laboratory water grades. For Purified Water, see EMI.",
-     "link": "emi",
-     "link_label": "See EMI"
     }
    ]
   },
@@ -88,7 +250,7 @@
    "h": "Where to go next",
    "items": [
     "equipment",
-    "p-40",
+    "emi-pt",
     "buying",
     "contact-proposal"
    ]
@@ -96,24 +258,49 @@
  ],
  "cta": {
   "h": "Ask about the dosing tank",
-  "body": "Tell us where it will work. An engineer replies in writing with what we can say today, and the datasheet when it exists.",
+  "body": "Send us five facts and we will tell you plainly whether the dosing tank fits. An engineer replies in writing with price and lead time.",
   "button": "Ask about the dosing tank",
   "link": "contact-proposal",
   "intent": "I want standard equipment|Dosing tank",
   "include": [
-   "Where and how it will be used",
-   "Feed water or site conditions, if known",
-   "How many units, and when"
+   "Chemical and strength",
+   "RO feed flow",
+   "Dose you need",
+   "Line pressure",
+   "Control signal, if any"
   ],
   "turnaround": "Confirmed when you enquire",
   "returns": [
-   "What we can say today",
-   "Lead time for the first units",
-   "The datasheet, when it exists"
+   "Price and lead time",
+   "Questions on fit"
   ]
  },
  "todo": [
-  "Equipment (2026-11-23): stub page. The repository aquemi-official/dosing-tank holds only a README; every fact is a placeholder. Write what the dosing tank is, what it is for and who buys it, then the datasheet rows, then a drawing or photograph for the hero (assets/illustrations/dosing-tank.png).",
-  "Lead time and price for the first units ([product lead time, weeks])."
- ]
+  "Equipment (2026-12-02): the page follows the dosing tank data sheet AQ-DT-DS and brochure AQ-DT-BR, Rev A (December 2026), from the dosing-tank repository at a220733. A 100 L ACO PTB-100 polyethylene tank with a Grundfos DDA 7.5-16 digital dosing pump, a McMaster-Carr relief valve and the Grundfos I013 installation kit; makers are not named on the page.",
+  "Documents: the brochure and data sheet are served from assets/docs/ and open from the Documents section. Keep them in step with the repository. The repository has no warranty draft or pricing analysis; warranty, price and lead time are on request, as on the data sheet.",
+  "Figures: pump and tank figures are makers' ratings; mass figures and the tank-life table are estimates. Nothing has been built or tested. Open points in the repository (tank wall thickness, weight and lid venting not published by the maker; the pump's Canadian certification mark to confirm with Grundfos) stay off the page until settled.",
+  "Hero (2026-12-02): the product render (docs/renders/Dosing_Tank_render_transparent.webp, cut to its bounds as assets/renders/dosing-tank.webp) is the hero figure on the Flow mist ground; the technical-data tiles carry a \"Dosing tank\" nameplate. Regenerate when the CAD changes."
+ ],
+ "facts": [
+  {
+   "v": "100 L",
+   "l": "Solution tank · 26 US gal polyethylene, level scale moulded in"
+  },
+  {
+   "v": "7.5 L/h",
+   "l": "Maximum dose · adjustable down to 2.5 mL/h · up to 10 bar"
+  },
+  {
+   "v": "4-20 mA",
+   "l": "Control · or pulse, from the RO controller; or a set rate"
+  },
+  {
+   "v": "On request",
+   "l": "Price and lead time · confirmed when you enquire"
+  }
+ ],
+ "figure": {
+  "photo": "assets/renders/dosing-tank.webp",
+  "alt": "Rendering of the dosing tank: a tall polyethylene solution tank with a digital dosing pump and a relief valve mounted on its top beside the fill lid"
+ }
 }

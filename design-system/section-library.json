@@ -4875,6 +4875,7 @@
    "held": "8-10",
    "pages": [
     "a-9",
+    "dosing-tank",
     "p-40",
     "p-80"
    ],
@@ -4988,6 +4989,16 @@
      "last_seen": "2026-12-01",
      "commit": "9910755",
      "hash": "8d6fdd6f29"
+    },
+    {
+     "page": "dosing-tank",
+     "slot": 1,
+     "h": "Technical data",
+     "status": "live",
+     "first_seen": "2026-12-02",
+     "last_seen": "2026-12-02",
+     "commit": "83627d5",
+     "hash": "de5d42d33c"
     }
    ]
   },
@@ -9579,6 +9590,7 @@
    "held": "4-8",
    "pages": [
     "a-9",
+    "dosing-tank",
     "emi-edi",
     "emi-ro",
     "p-40",
@@ -9734,6 +9746,16 @@
      "last_seen": "2026-12-01",
      "commit": "9910755",
      "hash": "4300df74d7"
+    },
+    {
+     "page": "dosing-tank",
+     "slot": 0,
+     "h": "From the tank to the feed line",
+     "status": "live",
+     "first_seen": "2026-12-02",
+     "last_seen": "2026-12-02",
+     "commit": "83627d5",
+     "hash": "7bfee07c1f"
     }
    ]
   },

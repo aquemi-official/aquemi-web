@@ -881,6 +881,56 @@
      }
     ]
    }
+  },
+  {
+   "page": "dosing-tank",
+   "slot": 0,
+   "h": "From the tank to the feed line",
+   "status": "live",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "commit": "83627d5",
+   "hash": "7bfee07c1f",
+   "block": {
+    "type": "diagram",
+    "look": "winding-route",
+    "nav": "How it works",
+    "anchor": "process",
+    "h": "From the tank to the feed line",
+    "intro": "One chemical per station. The pump draws solution from the tank and meters it into the dosed line; relief and vent flows return to the tank.",
+    "stages": [
+     {
+      "t": "Solution tank",
+      "icon": "tank",
+      "label": "Tank",
+      "d": "100 L of polyethylene with a level scale moulded into the wall and a 5-1/2 in threaded fill lid."
+     },
+     {
+      "t": "Foot valve and level switch",
+      "icon": "gauge",
+      "label": "Level",
+      "d": "Inside the tank. First step: a low-level warning. Second step: the pump stops and signals empty."
+     },
+     {
+      "t": "Dosing pump",
+      "icon": "pump",
+      "label": "Pump",
+      "d": "A diaphragm pump on a stepper motor, 2.5 mL/h to 7.5 L/h, set on the display or driven by a 4-20 mA or pulse signal."
+     },
+     {
+      "t": "Relief valve",
+      "icon": "valve",
+      "label": "Relief",
+      "d": "Adjustable up to 10 bar. If the line is blocked it opens and drains the flow straight back into the tank."
+     },
+     {
+      "t": "Injection valve",
+      "icon": "droplet",
+      "label": "Out",
+      "d": "1/2 in NPT, supplied loose with tubing, for the dosing point on the RO feed line."
+     }
+    ]
+   }
   }
  ]
 }
