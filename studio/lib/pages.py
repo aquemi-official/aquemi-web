@@ -19,6 +19,7 @@ import hashlib
 import html.parser
 import json
 import os
+import time
 import re
 import subprocess
 
@@ -261,5 +262,12 @@ def write_index(project):
     p = os.path.join(d, 'pages.json')
     new = json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + '\n'
     if not os.path.exists(p) or open(p, encoding='utf8').read() != new:
-        open(p, 'w', encoding='utf8', newline='\n').write(new)
+        for i in range(5):  # a transient OSError on a synced folder must not leave the index stale (see core.put)
+            try:
+                open(p, 'w', encoding='utf8', newline='\n').write(new)
+                break
+            except OSError:
+                if i == 4:
+                    raise
+                time.sleep(0.4)
     return pages

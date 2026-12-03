@@ -3,6 +3,7 @@ Run it as python studio/studio.py <command>; see studio.py for the command list.
 import fnmatch
 import json
 import os
+import time
 import re
 import shutil
 import subprocess
@@ -51,11 +52,24 @@ def bar_js(P):
     return head + src.replace('/*@CONFIG@*/null', json.dumps(bar_config(P), ensure_ascii=False, separators=(',', ':')))
 
 
+def put(path, text, tries=5):
+    """Write a generated file. A write can fail with a transient OSError on some machines (a synced or scanned folder
+    returns EINVAL for a moment); retry a few times before giving up, so a build never leaves a generated file stale."""
+    for i in range(tries):
+        try:
+            open(path, 'w', encoding='utf8', newline='\n').write(text)
+            return
+        except OSError:
+            if i == tries - 1:
+                raise
+            time.sleep(0.4)
+
+
 def write(path, text):
     if os.path.exists(path) and open(path, encoding='utf8').read() == text:
         return False
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    open(path, 'w', encoding='utf8', newline='\n').write(text)
+    put(path, text)
     return True
 
 
