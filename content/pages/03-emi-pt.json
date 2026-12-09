@@ -12,8 +12,9 @@
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I have water data, no system yet|Feed water review",
  "secondary_cta": {
-  "label": "Replacing a train? See upgrades",
-  "link": "svc-upgrades#upgrades"
+  "label": "Request a proposal",
+  "link": "contact-proposal",
+  "intent": "I have a system already"
  },
  "blocks": [
   {
@@ -214,8 +215,7 @@
    "items": [
     {
      "q": "Can you replace our existing pretreatment?",
-     "a": "Yes, on makes and equipment confirmed when you enquire. We assess the system and replace the train; the existing pretreatment runs until cutover.",
-     "link": "svc-upgrades#upgrades"
+     "a": "Yes, on makes and equipment confirmed when you enquire. We assess the system and replace the train; the existing pretreatment runs until cutover."
     },
     {
      "q": "Our water meets drinking water standards. Why is that not enough?",
@@ -227,9 +227,7 @@
     },
     {
      "q": "What is replaced, and how often?",
-     "a": "Cartridges, filter media, carbon, softener resin and salt, on intervals set from your feed water and microbial counts.",
-     "link": "svc-service#running-cost",
-     "link_label": "Running cost"
+     "a": "Cartridges, filter media, carbon, softener resin and salt, on intervals set from your feed water and microbial counts."
     }
    ],
    "anchor": "faq"
@@ -239,9 +237,8 @@
    "h": "Where to go next",
    "items": [
     "emi-ro",
-    "svc-upgrades#upgrades",
-    "svc-service#visit",
-    "industries"
+    "industries",
+    "equipment"
    ]
   }
  ],

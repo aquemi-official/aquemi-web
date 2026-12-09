@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, items [{t, d, hold, icon, link}], lane (optional, a drawing label, aria-hidden). icon: a line icon name (wIcon); a link makes the step's name the link.",
  "best_for": "GateLine draws a short process as one double-line pipe on a navy band: each step owns a run of pipe with a line icon above and its number, name and line below, and a gate valve sits on every joint between steps.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-upgrades",
@@ -148,9 +148,9 @@
    "page": "svc-upgrades",
    "slot": 3,
    "h": "How an upgrade runs",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-08",
    "commit": "503a507",
    "hash": "930544108d",
    "block": {

@@ -17,23 +17,15 @@ var WP='home',WMENU=false,WINTENT='';/* WINTENT: option labels the last clicked 
    planned pages and anchors appear once their files exist (as the Footer). gate "filled": shown only once the target
    block's ISO 9001 row (else any row) holds no [placeholder] (NavBar.js wfilled).
    NAVTASKS: the "I need to" row, the same in every panel and one more group on phones; [target, words after "I need to"]. */
-var NAVTASKS=[['urs-guide','specify a new system'],['first-system','plan our first system'],['svc-upgrades#observation','answer a water observation'],
- ['quality#audit','qualify a supplier'],['buying','check cost, time and terms'],['contact-service','fix a stopped system'],['first-system#fit','check our use fits']];
+var NAVTASKS=[['first-system','plan our first system'],['contact-proposal','request a proposal'],['first-system#fit','check our use fits']];
 var NAVMENU=[
  {id:'equipment',label:'Equipment',sections:['Equipment','EMI'],hub:'equipment',lead:'EMI, our modular Purified Water system, and standard equipment with a fixed datasheet.',
   groups:[{h:'Water for industry',items:[['emi','EMI',"Modular Purified Water: the skids your water needs"],['emi-pt','PT','Pretreatment: protects the RO from your feed water'],['emi-ro','RO','Reverse osmosis, with the control panel'],
      ['emi-edi','EDI','Electrodeionization, where your limit needs it'],['emi-sds','SDS','Storage tank, pump and loop that keep water moving'],['emi-controls',null,'One panel for every skid: TOC, conductivity, alarms, records']]},
-   {h:'Water on site',items:[['p-40',null,'Hose-fed RO and DI cart: rinse, fill and top-up water'],['p-80',null,'Pump-fed RO/DI cart: two membranes, more water on a weak tap'],['dosing-tank',null,'Chemical dosing station for RO: a 100 L tank with a digital pump on top'],['portable-cip',null,'Clean-in-place on wheels; in design']]},
+   {h:'Water on site',items:[['p-40',null,'Hose-fed RO and DI cart: rinse, fill and top-up water'],['p-80',null,'Pump-fed RO/DI cart: two membranes, more water on a weak tap'],['dosing-tank',null,'Chemical dosing station for RO: a 100 L tank with a digital pump on top']]},
    {h:'Water from air',items:[['a-9',null,'Water from the air, into your own tank'],['equipment#which','Engineered or standard?','Who sets the design, what you receive']]}],
   feat:{to:'emi#configurations',eyebrow:'EMI',t:'Typical configurations',d:'Sized skid sets by industry, demand and feed water',icon:'loop'},
   foot:{t:'EMI is designed to meet USP <645> and <643>. The standard equipment is not for pharmaceutical, dialysis or laboratory water.',to:'emi#limits',link:'Limits'}},
- {id:'services',label:'Services',hub:'services',lead:'Design, fabrication, testing, qualification and service for your EMI system.',
-  groups:[{h:'Plan the project',items:[['project-plan',null,'Stages, durations and who does what']]},
-   {h:'Design, build, test',items:[['svc-design',null,'From your URS or design basis to approved design'],['svc-fabrication',null,'Skids and loops, every joint logged'],
-     ['svc-fat-sat',null,'Tests at our shop and on your site'],['svc-cq',null,'IQ, OQ, PQ, or acceptance to your spec'],['svc-documentation',null,'Every document from URS to turnover']]},
-   {h:'Running systems',items:[['svc-service',null,'Response times, visits, calibration and parts'],['svc-upgrades',null,'Options for an ageing system, with downtime'],
-     ['svc-upgrades#observation','After a water observation','The plan your inspector will ask for']]}],
-  feat:{to:'urs-guide',eyebrow:'Guide',t:'Writing your URS',d:'Settle what changes design, price and bidders',icon:'clipboard'}},
  {id:'industries',label:'Industries',hub:'industries',lead:'Where Purified Water goes in your plant. Many industries share the same water.',
   groups:[{h:'Regulated life sciences and healthcare',items:[['ind-pharma',null,'Liquids, creams, coatings and equipment rinse'],['ind-pharma#nhp','Natural health products','When your products need Purified Water'],
      ['ind-meddevice',null,'Final rinse water with records auditors accept'],
@@ -43,12 +35,10 @@ var NAVMENU=[
      ['industries','All industries and uses','Where the water goes, industry by industry']]}],
   feat:{to:'first-system',eyebrow:'Plain guide',t:'Your first system',d:'Grade, site, staff time and cost, plainly',icon:'droplet'},
   foot:{t:'Not listed? Most uses share the same water. Not offered: dialysis water and semiconductor ultrapure water.'}},
- {id:'about',label:'Company',sections:['Company','Contact'],hub:'about',lead:'Who we are, our quality system, how buying from us works, and how to reach us.',
-  groups:[{h:'About us',items:[['about','About Aquemi','Our team, company facts and where we work'],['news','Technical notes','Short answers to Purified Water questions'],['careers',null,'Open roles, pay and how we hire']]},
-   {h:'Working with us',items:[['quality',null,'Our processes, certification and how to audit us'],['quality#verify','Qualify us as a supplier','Documents, audits and tests you can run'],['contact-locations','Locations and coverage','On-site times and engineering seals by province']]},
-   {h:'Contact',items:[['contact-proposal',null,'Send a URS, tender, product or water data'],['contact-service',null,'Faults, calibration and parts for running systems']]}],
-  phoneDrop:['contact-proposal','contact-service'],
-  feat:{to:'buying',eyebrow:'For procurement and finance',t:'Buying from Aquemi',d:'Terms, payment, onboarding and your RFQ',icon:'briefcase'}}];
+ {id:'about',label:'Company',sections:['Company','Contact'],hub:'about',lead:'Who we are, and how to reach us.',
+  groups:[{h:'About us',items:[['about','About Aquemi','Our team, company facts and where we work']]},
+   {h:'Contact',items:[['contact-proposal',null,'Send a URS, tender, product or water data']]}],
+  phoneDrop:['contact-proposal']}];
 /* NAVSECT: [bar label, hub] per section (Hero.js heroIndex finds a hub by it) */
 var NAVSECT=NAVMENU.map(function(s){return [s.label,s.hub]});
 /* CONTACT: the one source for the contact facts the NavBar menu and the Footer show (DR-008): the contact email, the

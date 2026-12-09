@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, intro, method, items [{t, d, hold, link, stage}]. stage (optional): plan, receive, qualify, join, test, clean (default from the step's words). A step whose text names a witness point gets a \"Witness point\" tag (the sentence moves out of the text, unchanged); a hold step gets the stamp \"Hold point · Signed by …\".",
  "best_for": "JointSteps tells a fabrication sequence on one joint: a navy title column, a drawing sheet with the joint drawn large in isometric, and the steps on a numbered rail with hold point (HP) and witness point (WP) codes; as the rail is read, the sheet shows what that step does to the joint.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-fabrication",
@@ -195,9 +195,9 @@
    "page": "svc-fabrication",
    "slot": 1,
    "h": "From pipe to turnover",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "e544cf9f01",
    "block": {

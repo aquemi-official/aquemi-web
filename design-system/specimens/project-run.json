@@ -301,9 +301,9 @@
    "page": "home",
    "slot": 3,
    "h": "From order to water in use",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "bb24fb70c1",
    "block": {
@@ -341,6 +341,50 @@
       "t": "Support",
       "d": "Service, calibration and spare parts after handover.",
       "link": "svc-service"
+     }
+    ],
+    "look": "project-run",
+    "intro": "Not under good manufacturing practice (GMP)? The same stages apply, with an acceptance test in place of qualification."
+   }
+  },
+  {
+   "page": "home",
+   "slot": 3,
+   "h": "From order to water in use",
+   "status": "live",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "commit": "b9f5000",
+   "hash": "d5d221957a",
+   "block": {
+    "type": "steps",
+    "anchor": "steps",
+    "h": "From order to water in use",
+    "items": [
+     {
+      "t": "Design",
+      "d": "We turn your user requirement specification (URS) into a design you approve before anything is built."
+     },
+     {
+      "t": "Fabricate",
+      "d": "We build the skids in our Ontario shop."
+     },
+     {
+      "t": "Test",
+      "d": "A factory acceptance test (FAT) with water, to a protocol your quality unit approves."
+     },
+     {
+      "t": "Qualify",
+      "d": "Site tests, then installation and operational qualification (IQ/OQ) to protocols your quality unit approves."
+     },
+     {
+      "t": "Water in use",
+      "d": "Your quality unit releases the water after the first phase of performance qualification (PQ).",
+      "art": "emi-sds"
+     },
+     {
+      "t": "Support",
+      "d": "Service, calibration and spare parts after handover."
      }
     ],
     "look": "project-run",

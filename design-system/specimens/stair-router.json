@@ -4,7 +4,7 @@
  "type": "table",
  "fields": "as the router: cols (first is the situation column), rows (first cell the situation, each other cell a string or {t, link, intent}).",
  "best_for": "StairRouter draws a router table (\"which situation are you in, where do you start\") as a rising staircase of situation cards over huge cropped outline type, every route open at once.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "services",
@@ -639,9 +639,9 @@
    "page": "services",
    "slot": 0,
    "h": "Where to start",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "26e5ec778e",
    "block": {

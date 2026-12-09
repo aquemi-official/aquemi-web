@@ -12,8 +12,8 @@
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I have a URS or a draft|Review of another document|Controls URS or functional specification",
  "secondary_cta": {
-  "label": "See the documentation package",
-  "link": "svc-documentation"
+  "label": "Request a proposal",
+  "link": "contact-proposal"
  },
  "blocks": [
   {
@@ -115,8 +115,7 @@
     },
     {
      "q": "Can we release water on online TOC and conductivity?",
-     "a": "Yes, for TOC and conductivity, once qualification shows online readings match point-of-use samples. Microbial counts stay laboratory tests.",
-     "link": "svc-cq"
+     "a": "Yes, for TOC and conductivity, once qualification shows online readings match point-of-use samples. Microbial counts stay laboratory tests."
     },
     {
      "q": "Do sites outside good manufacturing practice (GMP) get the same controls?",
@@ -126,9 +125,7 @@
     },
     {
      "q": "Do we get full access to the PLC and HMI code?",
-     "a": "Code access and ownership are set out in your proposal. Whether the code's version and checksum are recorded at the factory acceptance test (FAT) is confirmed there too; a recorded checksum lets you show the running code is the tested code.",
-     "link": "buying#terms",
-     "link_label": "Drawings and code terms"
+     "a": "Code access and ownership are set out in your proposal. Whether the code's version and checksum are recorded at the factory acceptance test (FAT) is confirmed there too; a recorded checksum lets you show the running code is the tested code."
     },
     {
      "q": "Our IT team allows no remote access to GMP equipment.",
@@ -140,11 +137,9 @@
    "type": "related",
    "h": "Where to go next",
    "items": [
-    "svc-fat-sat",
-    "quality",
-    "svc-upgrades#upgrades",
-    "svc-service",
-    "ind-pharma"
+    "ind-pharma",
+    "equipment",
+    "emi"
    ]
   }
  ],

@@ -4,7 +4,7 @@
  "type": "table",
  "fields": "as the roles table: cols [document, written, reviewed], rows [[document, written, reviewed]] (strings or {t, link}), fold, fold_noun, key (optional [Aquemi, your side, both] labels; default \"Aquemi\", \"Your team\", \"Shared\").",
  "best_for": "SignatureBlocks sets a roles table (who writes, who reviews) as the signature block at the foot of each document, the party in each field shown by its box (look `signature-blocks`, table block `as: \"roles\"`).",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-cq",
@@ -209,9 +209,9 @@
    "page": "svc-cq",
    "slot": 1,
    "h": "Who writes, who reviews",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "4a1d80618c",
    "block": {

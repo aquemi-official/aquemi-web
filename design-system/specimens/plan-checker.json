@@ -4,7 +4,7 @@
  "type": "table",
  "fields": "(as: \"plans\"): cols [label, plan…] (a head may be {t, intent}), rows; the row whose label starts \"Suits\" goes in the head tile; fold (terms shown first), fold_noun; recommend (only when the page says so).",
  "best_for": "PlanChecker compares service plans as a checker of square tiles on limestone: one column per plan alternating navy and limestone, a head tile with a huge light slash numeral, the plan name and who it suits, a terms tile whose rows line up across the plans, and each plan's own button.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-service",
@@ -438,9 +438,9 @@
    "page": "svc-service",
    "slot": 0,
    "h": "Service plans: response, scope, price",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "0e52f45886",
    "block": {

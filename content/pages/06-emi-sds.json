@@ -12,8 +12,8 @@
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I have water data, no system yet|Sizing proposal|SDS skid",
  "secondary_cta": {
-  "label": "See the documentation package",
-  "link": "svc-documentation"
+  "label": "Request a proposal",
+  "link": "contact-proposal"
  },
  "blocks": [
   {
@@ -156,9 +156,7 @@
    "items": [
     {
      "q": "We had a plastic loop fail before. What is different?",
-     "a": "Joints and supports. Each joint is made by a qualified welder and logged; supports follow the pipe maker's published data. Tell us what failed in yours; we check our design against it.",
-     "link": "svc-fabrication",
-     "link_label": "How joints are logged"
+     "a": "Joints and supports. Each joint is made by a qualified welder and logged; supports follow the pipe maker's published data. Tell us what failed in yours; we check our design against it."
     },
     {
      "q": "How do you keep flow turbulent when several outlets open?",
@@ -166,8 +164,7 @@
     },
     {
      "q": "Can we add points of use later?",
-     "a": "Yes, after a hydraulic check at the new peak demand. Each branch is cut in with the point-of-use valve named in your proposal, under your change control. Shutdown: planned with you.",
-     "link": "svc-upgrades"
+     "a": "Yes, after a hydraulic check at the new peak demand. Each branch is cut in with the point-of-use valve named in your proposal, under your change control. Shutdown: planned with you."
     },
     {
      "q": "How do you show the sanitant reached every outlet?",
@@ -182,7 +179,6 @@
    "items": [
     "emi-ro",
     "emi-controls",
-    "svc-service",
     "ind-hospital-lab"
    ]
   }

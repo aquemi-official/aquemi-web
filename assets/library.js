@@ -19,23 +19,15 @@ var WP='home',WMENU=false,WINTENT='';/* WINTENT: option labels the last clicked 
    planned pages and anchors appear once their files exist (as the Footer). gate "filled": shown only once the target
    block's ISO 9001 row (else any row) holds no [placeholder] (NavBar.js wfilled).
    NAVTASKS: the "I need to" row, the same in every panel and one more group on phones; [target, words after "I need to"]. */
-var NAVTASKS=[['urs-guide','specify a new system'],['first-system','plan our first system'],['svc-upgrades#observation','answer a water observation'],
- ['quality#audit','qualify a supplier'],['buying','check cost, time and terms'],['contact-service','fix a stopped system'],['first-system#fit','check our use fits']];
+var NAVTASKS=[['first-system','plan our first system'],['contact-proposal','request a proposal'],['first-system#fit','check our use fits']];
 var NAVMENU=[
  {id:'equipment',label:'Equipment',sections:['Equipment','EMI'],hub:'equipment',lead:'EMI, our modular Purified Water system, and standard equipment with a fixed datasheet.',
   groups:[{h:'Water for industry',items:[['emi','EMI',"Modular Purified Water: the skids your water needs"],['emi-pt','PT','Pretreatment: protects the RO from your feed water'],['emi-ro','RO','Reverse osmosis, with the control panel'],
      ['emi-edi','EDI','Electrodeionization, where your limit needs it'],['emi-sds','SDS','Storage tank, pump and loop that keep water moving'],['emi-controls',null,'One panel for every skid: TOC, conductivity, alarms, records']]},
-   {h:'Water on site',items:[['p-40',null,'Hose-fed RO and DI cart: rinse, fill and top-up water'],['p-80',null,'Pump-fed RO/DI cart: two membranes, more water on a weak tap'],['dosing-tank',null,'Chemical dosing station for RO: a 100 L tank with a digital pump on top'],['portable-cip',null,'Clean-in-place on wheels; in design']]},
+   {h:'Water on site',items:[['p-40',null,'Hose-fed RO and DI cart: rinse, fill and top-up water'],['p-80',null,'Pump-fed RO/DI cart: two membranes, more water on a weak tap'],['dosing-tank',null,'Chemical dosing station for RO: a 100 L tank with a digital pump on top']]},
    {h:'Water from air',items:[['a-9',null,'Water from the air, into your own tank'],['equipment#which','Engineered or standard?','Who sets the design, what you receive']]}],
   feat:{to:'emi#configurations',eyebrow:'EMI',t:'Typical configurations',d:'Sized skid sets by industry, demand and feed water',icon:'loop'},
   foot:{t:'EMI is designed to meet USP <645> and <643>. The standard equipment is not for pharmaceutical, dialysis or laboratory water.',to:'emi#limits',link:'Limits'}},
- {id:'services',label:'Services',hub:'services',lead:'Design, fabrication, testing, qualification and service for your EMI system.',
-  groups:[{h:'Plan the project',items:[['project-plan',null,'Stages, durations and who does what']]},
-   {h:'Design, build, test',items:[['svc-design',null,'From your URS or design basis to approved design'],['svc-fabrication',null,'Skids and loops, every joint logged'],
-     ['svc-fat-sat',null,'Tests at our shop and on your site'],['svc-cq',null,'IQ, OQ, PQ, or acceptance to your spec'],['svc-documentation',null,'Every document from URS to turnover']]},
-   {h:'Running systems',items:[['svc-service',null,'Response times, visits, calibration and parts'],['svc-upgrades',null,'Options for an ageing system, with downtime'],
-     ['svc-upgrades#observation','After a water observation','The plan your inspector will ask for']]}],
-  feat:{to:'urs-guide',eyebrow:'Guide',t:'Writing your URS',d:'Settle what changes design, price and bidders',icon:'clipboard'}},
  {id:'industries',label:'Industries',hub:'industries',lead:'Where Purified Water goes in your plant. Many industries share the same water.',
   groups:[{h:'Regulated life sciences and healthcare',items:[['ind-pharma',null,'Liquids, creams, coatings and equipment rinse'],['ind-pharma#nhp','Natural health products','When your products need Purified Water'],
      ['ind-meddevice',null,'Final rinse water with records auditors accept'],
@@ -45,12 +37,10 @@ var NAVMENU=[
      ['industries','All industries and uses','Where the water goes, industry by industry']]}],
   feat:{to:'first-system',eyebrow:'Plain guide',t:'Your first system',d:'Grade, site, staff time and cost, plainly',icon:'droplet'},
   foot:{t:'Not listed? Most uses share the same water. Not offered: dialysis water and semiconductor ultrapure water.'}},
- {id:'about',label:'Company',sections:['Company','Contact'],hub:'about',lead:'Who we are, our quality system, how buying from us works, and how to reach us.',
-  groups:[{h:'About us',items:[['about','About Aquemi','Our team, company facts and where we work'],['news','Technical notes','Short answers to Purified Water questions'],['careers',null,'Open roles, pay and how we hire']]},
-   {h:'Working with us',items:[['quality',null,'Our processes, certification and how to audit us'],['quality#verify','Qualify us as a supplier','Documents, audits and tests you can run'],['contact-locations','Locations and coverage','On-site times and engineering seals by province']]},
-   {h:'Contact',items:[['contact-proposal',null,'Send a URS, tender, product or water data'],['contact-service',null,'Faults, calibration and parts for running systems']]}],
-  phoneDrop:['contact-proposal','contact-service'],
-  feat:{to:'buying',eyebrow:'For procurement and finance',t:'Buying from Aquemi',d:'Terms, payment, onboarding and your RFQ',icon:'briefcase'}}];
+ {id:'about',label:'Company',sections:['Company','Contact'],hub:'about',lead:'Who we are, and how to reach us.',
+  groups:[{h:'About us',items:[['about','About Aquemi','Our team, company facts and where we work']]},
+   {h:'Contact',items:[['contact-proposal',null,'Send a URS, tender, product or water data']]}],
+  phoneDrop:['contact-proposal']}];
 /* NAVSECT: [bar label, hub] per section (Hero.js heroIndex finds a hub by it) */
 var NAVSECT=NAVMENU.map(function(s){return [s.label,s.hub]});
 /* CONTACT: the one source for the contact facts the NavBar menu and the Footer show (DR-008): the contact email, the
@@ -435,7 +425,7 @@ document.addEventListener('input',function(ev){var fm=ev.target.closest&&ev.targ
    Phones (pass 12 C, G-C1/F1): at 600 px and under each column is a disclosure: a 48 px head button (aria-expanded,
    aria-controls) over its links, Company open at first, the others closed; above 600 px the button is not shown, the
    column name is a plain heading and every column is open. One delegated click handler for the whole site. */
-function wFoot(){var cols=[['Equipment',['emi','emi-pt','emi-ro','emi-edi','emi-sds','emi-controls','p-40','p-80','dosing-tank','portable-cip','a-9']],['Services',['urs-guide','project-plan','svc-design','svc-fabrication','svc-fat-sat','svc-cq','svc-documentation','svc-service','svc-upgrades']],['Industries',['first-system','ind-pharma','ind-pharma#nhp','ind-meddevice','ind-hospital-lab','ind-personal-care','ind-process']],['Company',['about','buying','quality','news','careers','contact-proposal','contact-service','contact-locations']]],
+function wFoot(){var cols=[['Equipment',['emi','emi-pt','emi-ro','emi-edi','emi-sds','emi-controls','p-40','p-80','dosing-tank','a-9']],['Industries',['first-system','ind-pharma','ind-pharma#nhp','ind-meddevice','ind-hospital-lab','ind-personal-care','ind-process']],['Company',['about','contact-proposal']]],
   label={'ind-pharma#nhp':'Natural health products','buying':'Buying from Aquemi'},legal=[['privacy','Privacy'],['terms','Terms'],['accessibility','Accessibility']];
  return '<footer class="aq-footer"><div class="aq-in"><div class="aq-footer__cols">'
   +'<div class="aq-footer__head"><img class="aq-footer__logo" src="brand/logo-limestone.svg" alt="aquemi"><p class="aq-footer__desc">Modular Purified Water packages for drug, device, personal care, hospital, laboratory and process plants. Designed, fabricated and tested in '+tx(CONTACT.shop)+'.</p>'
@@ -443,7 +433,7 @@ function wFoot(){var cols=[['Equipment',['emi','emi-pt','emi-ro','emi-edi','emi-
   +cols.map(function(c,i){var open=i===cols.length-1,id='wfoot-'+i;return '<nav class="aq-footer__col'+(open?' is-open':'')+'" aria-label="'+e(c[0])+'"><h5 class="aq-footer__colhead"><span class="aq-footer__colname">'+e(c[0])+'</span>'
    +'<button type="button" class="aq-footer__toggle" aria-expanded="'+open+'" aria-controls="'+id+'">'+e(c[0])+'<span class="aq-phone-kit__chev" aria-hidden="true"></span></button></h5>'
    +'<div class="aq-footer__links" id="'+id+'">'+c[1].filter(whas).map(function(id){return wlink(id,label[id])}).join('')+'</div></nav>'}).join('')
-  +'</div><div class="aq-footer__legal"><span>© 2026 Aquemi <span class="aq-ph">[legal entity name]</span></span><span>'+legal.map(function(l){return wp(l[0])?wlink(l[0],l[1]):e(l[1])}).join(' · ')+'</span></div>'
+  +'</div><div class="aq-footer__legal"><span>© 2026 Aquemi</span><span>'+legal.map(function(l){return wp(l[0])?wlink(l[0],l[1]):e(l[1])}).join(' · ')+'</span></div>'
   +'</div></footer>'}
 if(typeof document!=='undefined')document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.aq-footer__toggle');if(!b)return;
  var on=b.getAttribute('aria-expanded')!=='true',c=b.closest('.aq-footer__col');b.setAttribute('aria-expanded',String(on));if(c)c.classList.toggle('is-open',on)});
@@ -1582,7 +1572,8 @@ function navThemeBtn(){return '<button class="aq-nav__theme" type="button" id="w
  +'<svg class="aq-nav__sun" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.75v2M10 16.25v2M1.75 10h2M16.25 10h2M4.17 4.17l1.41 1.41M14.42 14.42l1.41 1.41M4.17 15.83l1.41-1.41M14.42 5.58l1.41-1.41"/></svg></button>'}
 function wHead(section){var cs=navOf(section),pg=wp(WP),jumps=navJumps(pg),T=navTasks();
  var cta=function(extra){return '<span class="aq-nav__frame'+(extra||'')+'"><a class="aq-btn aq-btn--primary" href="#contact-proposal" data-wp="contact-proposal">Request a proposal</a></span>'};
- var svc=function(cls){return '<a class="'+cls+'" href="#contact-service" data-wp="contact-service"'+(WP==='contact-service'?' aria-current="page"':'')+'>Service request</a>'};
+ /* The service-request link and the phone menu's urgent block show only while a service-request page exists (whas, as every menu entry): none since the focus of 2026-12-08 */
+ var svc=function(cls){return whas('contact-service')?'<a class="'+cls+'" href="#contact-service" data-wp="contact-service"'+(WP==='contact-service'?' aria-current="page"':'')+'>Service request</a>':''};
  return '<nav class="aq-nav" aria-label="Main"><a class="aq-nav__home" href="#home" data-wp="home" aria-label="Aquemi home"><img class="aq-nav__logo aq-nav__logo--lockup aq-logo--on-light" src="brand/lockup-navy.svg" alt="aquemi"><img class="aq-nav__logo aq-nav__logo--lockup aq-logo--on-dark" src="brand/lockup-limestone.svg" alt="aquemi"></a>'+
   '<ul class="aq-nav__links">'+NAVMENU.map(function(s){var c=s===cs;
    return s.panel===null?'<li class="aq-nav__item"><a href="#'+s.hub+'" data-wp="'+s.hub+'"'+(c?' aria-current="page"':'')+'>'+e(s.label)+'</a></li>'
@@ -1591,7 +1582,7 @@ function wHead(section){var cs=navOf(section),pg=wp(WP),jumps=navJumps(pg),T=nav
   '<span class="aq-nav__spacer"></span>'+svc('aq-nav__service')+navThemeBtn()+cta()+
   '<button class="aq-btn aq-btn--secondary aq-nav__toggle" type="button" id="wmenu" aria-expanded="'+WMENU+'"'+(WMENU?' aria-controls="wmenu-panel"':'')+'><span class="aq-nav__burger" aria-hidden="true"><i></i><i></i></span><span class="aq-nav__toggle-t">'+(WMENU?'Close':'Menu')+'</span></button></nav>'+
  (WMENU?'<div class="aq-menu" id="wmenu-panel">'+
-  '<div class="aq-menu__urgent" data-theme="light"><p class="aq-menu__ask">Production stopped?</p>'+svc('aq-menu__service')+'</div>'+
+  (whas('contact-service')?'<div class="aq-menu__urgent" data-theme="light"><p class="aq-menu__ask">Production stopped?</p>'+svc('aq-menu__service')+'</div>':'')+
   '<nav aria-label="Sections"><ul class="aq-menu__list aq-menu__list--sect">'+NAVMENU.map(function(s){var c=s===cs;
    return s.panel===null?'<li><a href="#'+s.hub+'" data-wp="'+s.hub+'"'+(c?' aria-current="page"':'')+'>'+e(s.label)+'</a></li>':menuGroup(s,c)}).join('')+
   (T.length?'<li><button type="button" class="aq-menu__sect" id="wm-b-tasks" aria-expanded="false" aria-controls="wm-g-tasks">I need to<span class="aq-menu__plus" aria-hidden="true"></span></button><div class="aq-menu__group" id="wm-g-tasks" hidden><div class="aq-menu__group-in"><ul class="aq-menu__tasks">'+

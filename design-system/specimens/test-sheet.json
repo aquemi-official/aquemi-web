@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, intro, items [{t, d, hold, link}], cols (optional header strip: [step, action, sign-off]; omitted, no strip), hold_label (the hold cell's label, default \"Hold point\"), tear (true: the last step sits below a perforation; default true when there are three or more steps).",
  "best_for": "TestSheet sets ordered steps as the protocol's own test sheet lying on a limestone table: ruled rows, tick boxes, signed and stamped hold points, the last step torn off along a perforation (look `test-sheet`, steps block).",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-fat-sat",
@@ -194,9 +194,9 @@
    "page": "svc-fat-sat",
    "slot": 2,
    "h": "From protocol to release, then SAT",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "d138a60912",
    "block": {

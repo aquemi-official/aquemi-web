@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "(a steps block with holds): h, items [{t, d, hold, link}], ground, lane (optional: the water line's label, a drawing label, aria-hidden). A link makes the step's name the link.",
  "best_for": "CutoverSchedule sets how an upgrade runs as a schedule: each step a row with its bar on one shared, not-to-scale timeline, a hold diamond where someone signs, and your system's water line above, broken only at the step that names a planned shutdown.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-upgrades",
@@ -255,9 +255,9 @@
    "page": "project-plan",
    "slot": 0,
    "h": "Stages, what each leaves, and who signs",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "1de949059d",
    "block": {

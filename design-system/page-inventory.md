@@ -34,22 +34,11 @@ EMI (Water for industry) and the standard items (Water on site, Water from air) 
 | [A-9 atmospheric water generator](https://aquemi-official.github.io/aquemi-web/#a-9) | Water from the air, into your own tank | diagram (How it works, #process: WindingRoute) · spec (Technical data, #data: ParamTiles with an A-9 nameplate) · table (Consumables, #consumables: SparesKit) · grid (Where it fits, #fits) · docs (Documents, #documents: DocList, three PDFs) · faq · related |
 | [P-80 portable pure-water cart](https://aquemi-official.github.io/aquemi-web/#p-80) | More low-mineral water, made where the job is | diagram (How it works, #process: WindingRoute) · spec (Technical data, #data: ParamTiles with a P-80 nameplate) · table (Consumables, #consumables: SparesKit) · grid (Where it fits, #fits) · docs (Documents, #documents: DocList, two PDFs) · faq · related |
 | [Dosing tank chemical dosing station](https://aquemi-official.github.io/aquemi-web/#dosing-tank) | A steady dose from one ready-built unit | diagram (How it works, #process: WindingRoute) · spec (Technical data, #data: ParamTiles with a nameplate) · table (Sizing, #sizing) · grid (Where it fits, #fits) · docs (Documents, #documents: DocList, two PDFs) · faq · related |
-| [Portable CIP](https://aquemi-official.github.io/aquemi-web/#portable-cip) | Portable CIP: in design | spec (Technical data, #data), faq (FAQ, #faq), closing (checklist, returns) |
 
 ## Services
 
 | Page | Headline | Sections |
 | --- | --- | --- |
-| [Services](https://aquemi-official.github.io/aquemi-web/#services) | Purified Water services, from design to upgrades | table as router (Where to start, #start: StairRouter), faq (FAQ, #faq), closing (checklist, returns) |
-| [Writing your URS](https://aquemi-official.github.io/aquemi-web/#urs-guide) | Writing a URS for a Purified Water system | steps (Outline, #outline: BinderTabs), table (Must-haves, #priority: BidRoute), faq (FAQ, #faq), closing (checklist, returns) |
-| [How a project runs](https://aquemi-official.github.io/aquemi-web/#project-plan) | How a project runs, from order to water in use | steps (Stages, #stages: CutoverSchedule), table as evidence (Who does what, #who: ReaderSplit), faq (FAQ, #changes), closing (checklist, returns) |
-| [Process design and engineering](https://aquemi-official.github.io/aquemi-web/#svc-design) | Purified Water system design, traced to your URS | steps (Stages, #stages: FidelityLadder), docs (What you receive, #deliverables: IssuedSet), faq (FAQ, #faq), closing (checklist, returns) |
-| [Fabrication](https://aquemi-official.github.io/aquemi-web/#svc-fabrication) | Trace any joint back to its welder and material | table as evidence (Joint log, #joint-log, fold 4: JointTag), steps (Hold points, #steps: JointSteps), faq (FAQ, #faq), closing (checklist, returns) |
-| [FAT and SAT](https://aquemi-official.github.io/aquemi-web/#svc-fat-sat) | Watch it run on water before it ships | table as versus (FAT and SAT, #versus: VersusSpread), prose as explainer (Why water, #wet-run: WetRunHmi), steps (Process, #steps: TestSheet), faq (FAQ, #faq), closing (checklist, returns) |
-| [Commissioning and qualification](https://aquemi-official.github.io/aquemi-web/#svc-cq) | IQ, OQ and a year of PQ | steps (Stages, #stages: StageTiles), table as roles (Who signs, #roles: SignatureBlocks), steps (PQ, #pq: PqCalendar), faq (FAQ, #faq), closing (checklist, returns) |
-| [Documentation package](https://aquemi-official.github.io/aquemi-web/#svc-documentation) | Every document your auditor asks for | docs (Index, #index, fold 4: IndexSheet), spec (Site safety, #safety, fold 3: CostSkid), form (Specimens, #samples), faq (FAQ, #faq), closing (checklist, returns) |
-| [Service and spare parts](https://aquemi-official.github.io/aquemi-web/#svc-service) | Service that keeps your water in specification | table as plans (Plans, #plans, fold 3: PlanChecker), spec (Running cost, #running-cost, fold 2: CostSkid), grid as route (Visits, #visit: VisitPlan), steps (Faults, #response: ResponseClock), faq (FAQ, #faq), closing (checklist, returns) |
-| [Upgrades and retrofits](https://aquemi-official.github.io/aquemi-web/#svc-upgrades) | Upgrade the system you have | table as roles (Findings, #observation: ApprovalMerge), table as router (Upgrades, #upgrades: RetrofitPlant), grid as route (Assessment, #assessment: ReviewReticles), steps (How it runs, #steps: GateLine), faq (FAQ, #faq), closing (checklist, returns) |
 
 ## Industries
 
@@ -68,10 +57,6 @@ EMI (Water for industry) and the standard items (Water on site, Water from air) 
 | Page | Headline | Sections |
 | --- | --- | --- |
 | [About](https://aquemi-official.github.io/aquemi-web/#about) | Purified Water packages, designed and built in Ontario | spec (Company, #facts: Colophon), grid (Team, #people: SourceSkid), grid (Canada, #canada: SiteTiles), faq (FAQ, #faq), closing (checklist, returns) |
-| [Buying from Aquemi](https://aquemi-official.github.io/aquemi-web/#buying) | How buying from us works | spec (Terms, #terms: ClauseTabs), table (Proposal, #proposal: JointSpine), steps (Your RFQ, #answer: BinderTabs), docs (Onboarding, #onboarding: OnboardingFan), faq (FAQ, #faq), closing (checklist, returns) |
-| [Quality management](https://aquemi-official.github.io/aquemi-web/#quality) | Audit our quality system before you award | table as evidence (Processes, #processes, fold 3: RecordTrail), grid (Certification, #certification: CertSeals), table as router (Qualify us, #verify: CheckLedger), form (Request, #audit), faq (FAQ), closing (checklist, returns) |
-| [Careers](https://aquemi-official.github.io/aquemi-web/#careers) | Design, build and service Purified Water packages | table as router (Roles, #roles: RoleLoop), steps (Hiring, #hiring: HirePath), form (Apply, #apply), faq (FAQ, #faq), closing (checklist, returns) |
-| [Technical notes](https://aquemi-official.github.io/aquemi-web/#news) | Water questions, answered in three sentences | register (Notes, #notes: NoteSheet), table (PP or stainless, #pp-or-stainless: MacroLeaders), faq (FAQ, #faq), form (Subscribe, #subscribe), closing (checklist, returns) |
 | [Privacy](https://aquemi-official.github.io/aquemi-web/#privacy) | Privacy notice | prose (What we collect, #collect), prose (Why we use it, #use), prose (This website, #website), prose (Sharing, #sharing), prose (Retention, #retention), prose (Your rights, #rights), closing. Linked from the footer's legal line and every privacy notice link (pass 13) |
 
 ## Contact
@@ -79,8 +64,6 @@ EMI (Water for industry) and the standard items (Water on site, Water from air) 
 | Page | Headline | Sections |
 | --- | --- | --- |
 | [Request a proposal](https://aquemi-official.github.io/aquemi-web/#contact-proposal) | Tell us what you need. An engineer replies. | contact-routes (Three ways in), form (Send, #intake), table (Requests, #requests, fold 7: RequestMenu), closing (checklist, returns) |
-| [Service request](https://aquemi-official.github.io/aquemi-web/#contact-service) | Service requests: faults, calibration and parts | contact-routes (Three ways in), table as router (Response times: RiserValves), form (Request, #request), faq (FAQ), closing (checklist) |
-| [Locations](https://aquemi-official.github.io/aquemi-web/#contact-locations) | Where we are, how fast we reach you | contact-routes (Three ways in), table (Contacts, #locations, fold 4: SitePlates), table as router (Coverage, #coverage: CoverageMap), form (Visit, #visit), closing (checklist, returns) |
 
 ## Site sections and their components
 

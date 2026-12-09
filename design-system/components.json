@@ -216,7 +216,7 @@
    "height": "2200",
    "width": "1300",
    "subtitle": "Desktop header with the Systems panel open; phone menu with the urgent block and the Systems group open",
-   "summary": "The site header: logo, the six sections as mega menu buttons, a \"Service request\" link and one call to action; on narrow screens a menu with the urgent block and the sections as an accordion."
+   "summary": "The site header: logo, the sections as mega menu buttons, a \"Service request\" link (only while a service-request page exists; none since 2026-12-08) and one call to action; on narrow screens a menu with the urgent block (the same condition) and the sections as an accordion."
   },
   {
    "name": "SectionNav",
@@ -246,7 +246,9 @@
    "height": "1120",
    "width": "1100",
    "subtitle": "Who prepares each request, lanes merging into one approval",
-   "summary": "ApprovalMerge shows who prepares and who approves each request as lanes that merge into one approval: each request large on the left, its preparer a node on that party's lane, a wire from every node into one bus that ends in a single stamp naming the approver."
+   "summary": "ApprovalMerge shows who prepares and who approves each request as lanes that merge into one approval: each request large on the left, its preparer a node on that party's lane, a wire from every node into one bus that ends in a single stamp naming the approver.",
+   "retired": true,
+   "look": "approval-merge"
   },
   {
    "name": "AuditManifold",
@@ -302,7 +304,9 @@
    "height": "800",
    "width": "1200",
    "subtitle": "Must-haves, preferences and how bids answer: one route through six stations keyed to the rows",
-   "summary": "BidRoute draws how a bid travels through a URS as one route through numbered stations, one per table row, each station a line pictogram of what that practice does to the bids, with the rows as cards under their stations."
+   "summary": "BidRoute draws how a bid travels through a URS as one route through numbered stations, one per table row, each station a line pictogram of what that practice does to the bids, with the rows as cards under their stations.",
+   "retired": true,
+   "look": "bid-route"
   },
   {
    "name": "BinderSpines",
@@ -324,7 +328,9 @@
    "height": "1400",
    "width": "1280",
    "subtitle": "Ordered items filed as signed tab dividers in the open binder (the URS outline)",
-   "summary": "BinderTabs files ordered stages as tab dividers in the open qualification binder, each signed off before the next (look `binder-tabs`, steps block)."
+   "summary": "BinderTabs files ordered stages as tab dividers in the open qualification binder, each signed off before the next (look `binder-tabs`, steps block).",
+   "retired": true,
+   "look": "binder-tabs"
   },
   {
    "name": "BudgetBento",
@@ -412,7 +418,9 @@
    "height": "620",
    "width": "1100",
    "subtitle": "Certification status as sealed certificate tiles",
-   "summary": "CertSeals sets certification status as a Swiss row of certificate tiles: a seal (ring of ticks round the item's line icon), the standard or mark it is held to set large and light, what it covers and its status."
+   "summary": "CertSeals sets certification status as a Swiss row of certificate tiles: a seal (ring of ticks round the item's line icon), the standard or mark it is held to set large and light, what it covers and its status.",
+   "retired": true,
+   "look": "cert-seals"
   },
   {
    "name": "CheckLedger",
@@ -422,7 +430,9 @@
    "height": "1250",
    "width": "1100",
    "subtitle": "Six checks before a case study as a ledger of tiles: slash numeral, route, what you check, what it does not prove, time",
-   "summary": "CheckLedger sets a router table of checks a buyer can run before a case study exists as a ledger of tiles: each check is one row headed by a navy slash-numeral tile, then the route to arrange it, what you check, what it does not prove, and the time to arrange in mono at the right edge."
+   "summary": "CheckLedger sets a router table of checks a buyer can run before a case study exists as a ledger of tiles: each check is one row headed by a navy slash-numeral tile, then the route to arrange it, what you check, what it does not prove, and the time to arrange in mono at the right edge.",
+   "retired": true,
+   "look": "check-ledger"
   },
   {
    "name": "CheckerRouter",
@@ -454,7 +464,9 @@
    "height": "1500",
    "width": "1100",
    "subtitle": "Buying terms as proposal page one on a clipboard, each clause tab leader-lined to what it governs on a PP package",
-   "summary": "ClauseTabs shows commercial terms as page one of a proposal on a clipboard, with a numbered tab on each clause and a leader from every tab to what that clause governs on a small isometric PP package (look `clause-tabs`, a spec block)."
+   "summary": "ClauseTabs shows commercial terms as page one of a proposal on a clipboard, with a numbered tab on each clause and a leader from every tab to what that clause governs on a small isometric PP package (look `clause-tabs`, a spec block).",
+   "retired": true,
+   "look": "clause-tabs"
   },
   {
    "name": "Closing",
@@ -540,7 +552,9 @@
    "height": "1120",
    "width": "1100",
    "subtitle": "Running costs wired by number to the parts of one PW skid",
-   "summary": "CostSkid reads running costs off the system itself: one Purified Water skid in IsoKit line art beside the title, a numbered leader from each part a cost row belongs to, and the running-cost table under it led by the same numbers."
+   "summary": "CostSkid reads running costs off the system itself: one Purified Water skid in IsoKit line art beside the title, a numbered leader from each part a cost row belongs to, and the running-cost table under it led by the same numbers.",
+   "retired": true,
+   "look": "cost-skid"
   },
   {
    "name": "CoverageMap",
@@ -550,7 +564,9 @@
    "height": "1400",
    "width": "1100",
    "subtitle": "Can you support my site: one column per region beside a readout of the region in hand: its severity 1 time, seal stamp and lit tiles",
-   "summary": "CoverageMap sets a coverage table by region as one column per region beside an instrument readout: the region in hand, its severity 1 on-site time as the large figure, a seal stamp naming the CRN body and the engineering seal, and the tile map with its provinces lit."
+   "summary": "CoverageMap sets a coverage table by region as one column per region beside an instrument readout: the region in hand, its severity 1 on-site time as the large figure, a seal stamp naming the CRN body and the engineering seal, and the tile map with its provinces lit.",
+   "retired": true,
+   "look": "coverage-map"
   },
   {
    "name": "CutBand",
@@ -584,7 +600,9 @@
    "height": "920",
    "width": "1100",
    "subtitle": "An upgrade as a schedule, the water line broken only at cutover",
-   "summary": "CutoverSchedule sets how an upgrade runs as a schedule: each step a row with its bar on one shared, not-to-scale timeline, a hold diamond where someone signs, and your system's water line above, broken only at the step that names a planned shutdown."
+   "summary": "CutoverSchedule sets how an upgrade runs as a schedule: each step a row with its bar on one shared, not-to-scale timeline, a hold diamond where someone signs, and your system's water line above, broken only at the step that names a planned shutdown.",
+   "retired": true,
+   "look": "cutover-schedule"
   },
   {
    "name": "DecisionPlant",
@@ -748,7 +766,9 @@
    "height": "1220",
    "width": "1100",
    "subtitle": "Design stages as one drawing gaining detail, sheet by sheet, with hold-point stamps",
-   "summary": "FidelityLadder shows design stages as one drawing gaining detail on a navy blueprint band: every stage is a sheet with the same water package drawn at that stage's level (matrix, block route, P&ID, dimensioned isometric, frozen isometric, spools with their joints), joined by a run with a node per stage and a closed valve and \"Hold point\" stamp where you sign."
+   "summary": "FidelityLadder shows design stages as one drawing gaining detail on a navy blueprint band: every stage is a sheet with the same water package drawn at that stage's level (matrix, block route, P&ID, dimensioned isometric, frozen isometric, spools with their joints), joined by a run with a node per stage and a closed valve and \"Hold point\" stamp where you sign.",
+   "retired": true,
+   "look": "fidelity-ladder"
   },
   {
    "name": "FitEnvelope",
@@ -794,7 +814,9 @@
    "height": "560",
    "width": "1100",
    "subtitle": "Upgrade steps on one pipe with diaphragm valves",
-   "summary": "GateLine draws a short process as one double-line pipe on a navy band: each step owns a run of pipe with a line icon above and its number, name and line below, and a gate valve sits on every joint between steps."
+   "summary": "GateLine draws a short process as one double-line pipe on a navy band: each step owns a run of pipe with a line icon above and its number, name and line below, and a gate valve sits on every joint between steps.",
+   "retired": true,
+   "look": "gate-line"
   },
   {
    "name": "GhostSkid",
@@ -896,7 +918,9 @@
    "height": "820",
    "width": "1100",
    "subtitle": "How we hire: the test joint plate beside the steps on a vertical rail",
-   "summary": "HirePath sets the steps into a role as one drawing sheet: the section title and the practical interview's test joint drawn large as a duotone plate on the left, the steps on a slim vertical rail on the right, each with a gate tick, a mono number, its name and line."
+   "summary": "HirePath sets the steps into a role as one drawing sheet: the section title and the practical interview's test joint drawn large as a duotone plate on the left, the steps on a slim vertical rail on the right, each with a gate tick, a mono number, its name and line.",
+   "retired": true,
+   "look": "hire-path"
   },
   {
    "name": "HmiTrend",
@@ -930,7 +954,9 @@
    "height": "1560",
    "width": "1200",
    "subtitle": "Turnover package index as a ruled numbered sheet on navy with a folded leaf carrying a pipe-frame drawing",
-   "summary": "IndexSheet shows a document package's index as one printed sheet: a limestone sheet on the navy band with the section title set very large, every section numbered in a ruled two-column grid with all its documents in view, and a folded leaf at the right carrying one isometric line drawing of the system the package comes with."
+   "summary": "IndexSheet shows a document package's index as one printed sheet: a limestone sheet on the navy band with the section title set very large, every section numbered in a ruled two-column grid with all its documents in view, and a folded leaf at the right carrying one isometric line drawing of the system the package comes with.",
+   "retired": true,
+   "look": "index-sheet"
   },
   {
    "name": "IndustryDrops",
@@ -974,7 +1000,9 @@
    "height": "860",
    "width": "1100",
    "subtitle": "The documents you receive as an issued set of sheets dealt onto a desk, stamped with the step that uses them",
-   "summary": "IssuedSet shows the documents you receive as the issued set itself, dealt onto a desk: each document a sheet of paper at a slight turn with its code large, a miniature of what it looks like, its name and text, and a round stamp of the qualification step that uses it."
+   "summary": "IssuedSet shows the documents you receive as the issued set itself, dealt onto a desk: each document a sheet of paper at a slight turn with its code large, a miniature of what it looks like, its name and text, and a round stamp of the qualification step that uses it.",
+   "retired": true,
+   "look": "issued-set"
   },
   {
    "name": "JointMacro",
@@ -996,7 +1024,9 @@
    "height": "1000",
    "width": "1200",
    "subtitle": "The joint log as rows hanging off a pipe: each row level with its joint on the spine",
-   "summary": "JointSpine shows a log as rows hanging off a pipe: a twin-wall pipe drops in beside the title, bends and runs down the log as its spine, and each row sits level with a numbered joint on it."
+   "summary": "JointSpine shows a log as rows hanging off a pipe: a twin-wall pipe drops in beside the title, bends and runs down the log as its spine, and each row sits level with a numbered joint on it.",
+   "retired": true,
+   "look": "joint-spine"
   },
   {
    "name": "JointSteps",
@@ -1006,7 +1036,9 @@
    "height": "1150",
    "width": "1200",
    "subtitle": "From pipe to turnover, told on one joint: navy title column, the joint sheet, the step rail with HP/WP codes",
-   "summary": "JointSteps tells a fabrication sequence on one joint: a navy title column, a drawing sheet with the joint drawn large in isometric, and the steps on a numbered rail with hold point (HP) and witness point (WP) codes; as the rail is read, the sheet shows what that step does to the joint."
+   "summary": "JointSteps tells a fabrication sequence on one joint: a navy title column, a drawing sheet with the joint drawn large in isometric, and the steps on a numbered rail with hold point (HP) and witness point (WP) codes; as the rail is read, the sheet shows what that step does to the joint.",
+   "retired": true,
+   "look": "joint-steps"
   },
   {
    "name": "JointTag",
@@ -1016,7 +1048,9 @@
    "height": "1180",
    "width": "1100",
    "subtitle": "The joint log as a traceability tag hanging from the fused joint it records",
-   "summary": "JointTag shows a joint log as a traceability tag hanging from the joint it records: a polypropylene pipe in side view, fused at a double-rolled bead, runs off both page edges, and the tag on its wire carries one form box per log field, each field's number pinned on the part of the joint it describes."
+   "summary": "JointTag shows a joint log as a traceability tag hanging from the joint it records: a polypropylene pipe in side view, fused at a double-rolled bead, runs off both page edges, and the tag on its wire carries one form box per log field, each field's number pinned on the part of the joint it describes.",
+   "retired": true,
+   "look": "joint-tag"
   },
   {
    "name": "LayerStack",
@@ -1144,7 +1178,9 @@
    "height": "900",
    "width": "1280",
    "subtitle": "Grade, limit and inspector by industry, called out from a macro drawing of membrane leaves and a PP pipe",
-   "summary": "MacroLeaders sets a comparison table beside a macro drawing (RO membrane leaves fanned over a plain PP pipe labelled \"PP pipe\"; no weld bead while the joining method is open, FD-18, DR-018) and calls each row out from it with a numbered marker and a leader, so a by-industry table reads as one piece of equipment serving every row."
+   "summary": "MacroLeaders sets a comparison table beside a macro drawing (RO membrane leaves fanned over a plain PP pipe labelled \"PP pipe\"; no weld bead while the joining method is open, FD-18, DR-018) and calls each row out from it with a numbered marker and a leader, so a by-industry table reads as one piece of equipment serving every row.",
+   "retired": true,
+   "look": "macro-leaders"
   },
   {
    "name": "ManifoldRouter",
@@ -1254,7 +1290,9 @@
    "height": "1040",
    "width": "1280",
    "subtitle": "The notes register with its featured note as a tall drawing sheet, row 01 led into it",
-   "summary": "NoteSheet is the notes register with its featured note previewed as a tall folded-corner drawing sheet beside the numbered rows, one flow leader joining the sheet to the note's row (pass 12 E, concept 254)."
+   "summary": "NoteSheet is the notes register with its featured note previewed as a tall folded-corner drawing sheet beside the numbered rows, one flow leader joining the sheet to the note's row (pass 12 E, concept 254).",
+   "retired": true,
+   "look": "note-sheet"
   },
   {
    "name": "NotesRegister",
@@ -1284,7 +1322,9 @@
    "height": "780",
    "width": "1240",
    "subtitle": "Onboarding papers fanned out of an open folder: a tab per paper with its code, a status-stamp slot on each",
-   "summary": "OnboardingFan shows a supplier-onboarding set as an open folder with one tabbed paper fanned out per item, each paper carrying a status-stamp slot, so procurement sees every paper it checks before award and the status of each at a glance (look `onboarding-fan`, a docs block)."
+   "summary": "OnboardingFan shows a supplier-onboarding set as an open folder with one tabbed paper fanned out per item, each paper carrying a status-stamp slot, so procurement sees every paper it checks before award and the status of each at a glance (look `onboarding-fan`, a docs block).",
+   "retired": true,
+   "look": "onboarding-fan"
   },
   {
    "name": "OptionChecker",
@@ -1428,7 +1468,9 @@
    "height": "1180",
    "width": "1100",
    "subtitle": "Service plans as a checker of navy and limestone tiles, terms aligned across plans",
-   "summary": "PlanChecker compares service plans as a checker of square tiles on limestone: one column per plan alternating navy and limestone, a head tile with a huge light slash numeral, the plan name and who it suits, a terms tile whose rows line up across the plans, and each plan's own button."
+   "summary": "PlanChecker compares service plans as a checker of square tiles on limestone: one column per plan alternating navy and limestone, a head tile with a huge light slash numeral, the plan name and who it suits, a terms tile whose rows line up across the plans, and each plan's own button.",
+   "retired": true,
+   "look": "plan-checker"
   },
   {
    "name": "PlanSheets",
@@ -1460,7 +1502,9 @@
    "height": "960",
    "width": "1100",
    "subtitle": "C&Q: PQ phases beside the 336-sample readout, grid and year scale",
-   "summary": "PqCalendar sets PQ phases as a short numbered stack beside one instrument readout: the sample count as a giant light numeral, the sampling grid that makes it and a tick scale of the year (look `pq-calendar`, steps block)."
+   "summary": "PqCalendar sets PQ phases as a short numbered stack beside one instrument readout: the sample count as a giant light numeral, the sampling grid that makes it and a tick scale of the year (look `pq-calendar`, steps block).",
+   "retired": true,
+   "look": "pq-calendar"
   },
   {
    "name": "ProcessDiagram",
@@ -1602,7 +1646,9 @@
    "height": "1250",
    "width": "1100",
    "subtitle": "Eight quality processes as stations on one record trail, each dropping the record sheet it leaves onto the stack",
-   "summary": "RecordTrail sets the processes of a quality system as stations on one record trail, each station dropping the record sheet it leaves on a cord, the trail ending in a stack of sheets."
+   "summary": "RecordTrail sets the processes of a quality system as stations on one record trail, each station dropping the record sheet it leaves on a cord, the trail ending in a stack of sheets.",
+   "retired": true,
+   "look": "record-trail"
   },
   {
    "name": "RedlineSheet",
@@ -1656,7 +1702,9 @@
    "height": "860",
    "width": "1100",
    "subtitle": "Fault steps read off a stopwatch dial",
-   "summary": "ResponseClock tells what happens when something goes wrong as a response clock: a large stopwatch dial with one numbered station per step around its rim, a running arc from the step that starts the clock, and the steps listed beside it with huge light numbers."
+   "summary": "ResponseClock tells what happens when something goes wrong as a response clock: a large stopwatch dial with one numbered station per step around its rim, a running arc from the step that starts the clock, and the steps listed beside it with huge light numbers.",
+   "retired": true,
+   "look": "response-clock"
   },
   {
    "name": "ResponseLanes",
@@ -1678,7 +1726,9 @@
    "height": "1180",
    "width": "1100",
    "subtitle": "Upgrades on the running plant: existing faint, the sheet moves in on the new work",
-   "summary": "RetrofitPlant shows common upgrades on the running plant the way a retrofit drawing does: the existing plant faint on a navy blueprint, the stages an upgrade changes lit, and the upgrades as a tab list with the picked one's terms beside it."
+   "summary": "RetrofitPlant shows common upgrades on the running plant the way a retrofit drawing does: the existing plant faint on a navy blueprint, the stages an upgrade changes lit, and the upgrades as a tab list with the picked one's terms beside it.",
+   "retired": true,
+   "look": "retrofit-plant"
   },
   {
    "name": "ReturnSlips",
@@ -1700,7 +1750,9 @@
    "height": "900",
    "width": "1100",
    "subtitle": "Assessment areas as a drawing register with one viewfinder",
-   "summary": "ReviewReticles sets what an assessment reviews as a drawing register on a limestone sheet, with one inspection viewfinder that shows the pointed area's thing in IsoKit line art."
+   "summary": "ReviewReticles sets what an assessment reviews as a drawing register on a limestone sheet, with one inspection viewfinder that shows the pointed area's thing in IsoKit line art.",
+   "retired": true,
+   "look": "review-reticles"
   },
   {
    "name": "RevisionRegister",
@@ -1744,7 +1796,9 @@
    "height": "1500",
    "width": "1100",
    "subtitle": "Roles, base and pay: six roles in the bays of one pipe loop",
-   "summary": "RoleLoop sets a table of roles as the bays of one twin-wall pipe loop on the navy band: the loop meanders over one role card and under the next and runs back on the second row, and each role's branch off the loop carries a valve that reads open or closed only when the role's own copy says so."
+   "summary": "RoleLoop sets a table of roles as the bays of one twin-wall pipe loop on the navy band: the loop meanders over one role card and under the next and runs back on the second row, and each role's branch off the loop carries a valve that reads open or closed only when the role's own copy says so.",
+   "retired": true,
+   "look": "role-loop"
   },
   {
    "name": "RoleMatrix",
@@ -1896,7 +1950,9 @@
    "height": "1400",
    "width": "1100",
    "subtitle": "C&Q: who writes and who reviews as signature blocks; the reviewer signs",
-   "summary": "SignatureBlocks sets a roles table (who writes, who reviews) as the signature block at the foot of each document, the party in each field shown by its box (look `signature-blocks`, table block `as: \"roles\"`)."
+   "summary": "SignatureBlocks sets a roles table (who writes, who reviews) as the signature block at the foot of each document, the party in each field shown by its box (look `signature-blocks`, table block `as: \"roles\"`).",
+   "retired": true,
+   "look": "signature-blocks"
   },
   {
    "name": "SitePlates",
@@ -1906,7 +1962,9 @@
    "height": "760",
    "width": "1100",
    "subtitle": "Where to find us: the sites ledger beside a navy plate; the site you point at is drawn on the plate with its callouts",
-   "summary": "SitePlates sets a table of sites (site, what happens here, address, contact and hours) as a ledger beside one navy drawing plate: the site you point at, focus or choose is drawn on the plate with numbered callouts for what happens there."
+   "summary": "SitePlates sets a table of sites (site, what happens here, address, contact and hours) as a ledger beside one navy drawing plate: the site you point at, focus or choose is drawn on the plate with numbered callouts for what happens there.",
+   "retired": true,
+   "look": "site-plates"
   },
   {
    "name": "SiteTiles",
@@ -2016,7 +2074,9 @@
    "height": "900",
    "width": "1100",
    "subtitle": "C&Q: stages as navy and limestone tiles with slash numerals; the IQ tile carries the pipe drawing",
-   "summary": "StageTiles sets ordered stages as a Swiss row of navy and limestone tiles, each led by a huge light slash numeral, with the heading in a navy band over them (look `stage-tiles`, steps block)."
+   "summary": "StageTiles sets ordered stages as a Swiss row of navy and limestone tiles, each led by a huge light slash numeral, with the heading in a navy band over them (look `stage-tiles`, steps block).",
+   "retired": true,
+   "look": "stage-tiles"
   },
   {
    "name": "StairRouter",
@@ -2026,7 +2086,9 @@
    "height": "1000",
    "width": "1280",
    "subtitle": "Services: eight situations as a rising stair of cards over outline type, Go on the limestone wedge; phone width: a chip picker showing one card",
-   "summary": "StairRouter draws a router table (\"which situation are you in, where do you start\") as a rising staircase of situation cards over huge cropped outline type, every route open at once."
+   "summary": "StairRouter draws a router table (\"which situation are you in, where do you start\") as a rising staircase of situation cards over huge cropped outline type, every route open at once.",
+   "retired": true,
+   "look": "stair-router"
   },
   {
    "name": "StandardTiles",
@@ -2182,7 +2244,9 @@
    "height": "1000",
    "width": "1280",
    "subtitle": "FAT and SAT: the protocol as a signed test sheet, hold points stamped, SAT torn off",
-   "summary": "TestSheet sets ordered steps as the protocol's own test sheet lying on a limestone table: ruled rows, tick boxes, signed and stamped hold points, the last step torn off along a perforation (look `test-sheet`, steps block)."
+   "summary": "TestSheet sets ordered steps as the protocol's own test sheet lying on a limestone table: ruled rows, tick boxes, signed and stamped hold points, the last step torn off along a perforation (look `test-sheet`, steps block).",
+   "retired": true,
+   "look": "test-sheet"
   },
   {
    "name": "TieInRun",
@@ -2308,7 +2372,9 @@
    "height": "1300",
    "width": "1280",
    "subtitle": "FAT and SAT: an editorial spread, the comparison table beside one drawing of the installed system with the test bay and site boundaries",
-   "summary": "VersusSpread sets a FAT versus SAT table as an editorial spread: a navy mast with the heading at display scale, the numbered comparison table, and one line drawing of the installed system whose parts light for the test being read (look `versus-spread`, table block `as: \"versus\"`)."
+   "summary": "VersusSpread sets a FAT versus SAT table as an editorial spread: a navy mast with the heading at display scale, the numbered comparison table, and one line drawing of the installed system whose parts light for the test being read (look `versus-spread`, table block `as: \"versus\"`).",
+   "retired": true,
+   "look": "versus-spread"
   },
   {
    "name": "VisitPlan",
@@ -2318,7 +2384,9 @@
    "height": "780",
    "width": "1100",
    "subtitle": "A maintenance visit walked around the plant on a navy band, the signed report as the closing line",
-   "summary": "VisitPlan shows a service visit as a route around the system on one navy drawing band: the whole PW plant in IsoKit line art, the technician's walk as a dashed route on the floor in front of it with a numbered stop at each part the visit checks, the checks as captions along the base of the band, and the signed report as one limestone line that closes it."
+   "summary": "VisitPlan shows a service visit as a route around the system on one navy drawing band: the whole PW plant in IsoKit line art, the technician's walk as a dashed route on the floor in front of it with a numbered stop at each part the visit checks, the checks as captions along the base of the band, and the signed report as one limestone line that closes it.",
+   "retired": true,
+   "look": "visit-plan"
   },
   {
    "name": "VisitRoute",
@@ -2382,7 +2450,9 @@
    "height": "800",
    "width": "1280",
    "subtitle": "FAT and SAT: the explainer read along the test bay water route, dry check or with water",
-   "summary": "WetRunHmi sets an explainer as the test bay's water route on a navy blueprint ground: one double-wall pipe runs across the section and folds down and back up, each point sits beside its station, and a two-position switch runs the skid dry or with water (look `wet-run-hmi`, prose block `as: \"explainer\"`)."
+   "summary": "WetRunHmi sets an explainer as the test bay's water route on a navy blueprint ground: one double-wall pipe runs across the section and folds down and back up, each point sits beside its station, and a two-position switch runs the skid dry or with water (look `wet-run-hmi`, prose block `as: \"explainer\"`).",
+   "retired": true,
+   "look": "wet-run-hmi"
   },
   {
    "name": "WindingRoute",

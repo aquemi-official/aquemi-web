@@ -39,13 +39,11 @@
    "look": "approval-merge",
    "component": "ApprovalMerge",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a roles table: h, intro, cols [request, prepared by, approved by], rows, caption_noun, anchor.",
    "best_for": "ApprovalMerge shows who prepares and who approves each request as lanes that merge into one approval: each request large on the left, its preparer a node on that party's lane, a wire from every node into one bus that ends in a single stamp naming the approver.",
    "held": "4-6",
-   "pages": [
-    "svc-upgrades"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-upgrades",
@@ -81,9 +79,9 @@
      "page": "svc-upgrades",
      "slot": 0,
      "h": "After a water observation, failed test or accreditation finding",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "09c25f38ef"
     }
@@ -289,21 +287,19 @@
    "look": "bid-route",
    "component": "BidRoute",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: h, intro, cols [practice, what it does to the bids, use it for], rows [[practice, effect, use]], icons (look-only, one per row, in row order): gate | beam | pinch | sheet | slip | strips (default: that order). A row without a known icon gets a plain station (a ring on the route).",
    "best_for": "BidRoute draws how a bid travels through a URS as one route through numbered stations, one per table row, each station a line pictogram of what that practice does to the bids, with the rows as cards under their stations.",
    "held": "6",
-   "pages": [
-    "urs-guide"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "urs-guide",
      "slot": 1,
      "h": "Must-haves, preferences and how bids answer",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-03",
-     "last_seen": "2026-11-03",
+     "last_seen": "2026-12-08",
      "commit": "7f6820b",
      "hash": "df4c873d18"
     }
@@ -375,14 +371,11 @@
    "look": "binder-tabs",
    "component": "BinderTabs",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, link, label}]. label: the tab's short text (\"IQ\", \"FAT · SAT\"); without one the tab shows the stage number.",
    "best_for": "BinderTabs files ordered stages as tab dividers in the open qualification binder, each signed off before the next (look `binder-tabs`, steps block).",
    "held": "4-10",
-   "pages": [
-    "buying",
-    "urs-guide"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-cq",
@@ -448,9 +441,9 @@
      "page": "urs-guide",
      "slot": 0,
      "h": "What a Purified Water URS should settle",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "6d875a85f1"
     },
@@ -468,9 +461,9 @@
      "page": "buying",
      "slot": 2,
      "h": "Your URS or RFQ, answered line by line",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "8b05da878b"
     }
@@ -716,13 +709,11 @@
    "look": "cert-seals",
    "component": "CertSeals",
    "type": "grid",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, tag, icon, link}].",
    "best_for": "CertSeals sets certification status as a Swiss row of certificate tiles: a seal (ring of ticks round the item's line icon), the standard or mark it is held to set large and light, what it covers and its status.",
    "held": "3-5",
-   "pages": [
-    "quality"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "cmp-quality",
@@ -758,9 +749,9 @@
      "page": "quality",
      "slot": 1,
      "h": "Certification status",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "ba0aead19c"
     }
@@ -770,13 +761,11 @@
    "look": "check-ledger",
    "component": "CheckLedger",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "(a table, as \"router\"): h, intro, cols [check, route, does not prove, time], rows (cells strings or {t, link, intent}), fold, fold_noun.",
    "best_for": "CheckLedger sets a router table of checks a buyer can run before a case study exists as a ledger of tiles: each check is one row headed by a navy slash-numeral tile, then the route to arrange it, what you check, what it does not prove, and the time to arrange in mono at the right edge.",
    "held": "5-8",
-   "pages": [
-    "quality"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "projects",
@@ -852,9 +841,9 @@
      "page": "quality",
      "slot": 2,
      "h": "Qualify us as your supplier",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "9bc54cac53"
     }
@@ -916,11 +905,21 @@
      "page": "ind-pharma",
      "slot": 0,
      "h": "Your situation and where to start",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "755a01e96f"
+    },
+    {
+     "page": "ind-pharma",
+     "slot": 0,
+     "h": "Your situation and where to start",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "40b237daa4"
     }
    ]
   },
@@ -980,13 +979,11 @@
    "look": "clause-tabs",
    "component": "ClauseTabs",
    "type": "spec",
-   "status": "live",
+   "status": "retired",
    "fields": "(a spec block, as terms-sheet): h, intro, cols [term, ours, note], rows [{p, v, m, link, link_label, part}]. part (look-only): what the clause governs on the drawing: \"scope\" (default), \"base\", \"ro\", \"panel\", \"valve\" or \"option\". A tag sits beside a small part (the valve), never on it, so the lit part stays in view; no leader runs through the rack, its pump or the panel on its way to another part's tag. A value written \"a · b\" breaks into lines.",
    "best_for": "ClauseTabs shows commercial terms as page one of a proposal on a clipboard, with a numbered tab on each clause and a leader from every tab to what that clause governs on a small isometric PP package (look `clause-tabs`, a spec block).",
    "held": "8-10",
-   "pages": [
-    "buying"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "buying",
@@ -1012,9 +1009,9 @@
      "page": "buying",
      "slot": 0,
      "h": "Terms at a glance",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "9a816ba183"
     }
@@ -1218,11 +1215,21 @@
      "page": "about",
      "slot": 0,
      "h": "Company facts",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "b86b7c3516"
+    },
+    {
+     "page": "about",
+     "slot": 0,
+     "h": "Company facts",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "65761a5a40"
     }
    ]
   },
@@ -1398,14 +1405,11 @@
    "look": "cost-skid",
    "component": "CostSkid",
    "type": "spec",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, cols [item, interval or amount, set by], rows [{p, v, m, link, part}], fold, fold_noun. part: the skid stage(s) the row belongs to, space-separated: panel, gen (RO and EDI), pre (carbon and softener), soft (softener and brine tank), uv, pump, drain. A row without a part has no leader. Every row shows on every width (pass 12, S7: the numbers on the drawing point at them; fold / fold_noun are no longer read).",
    "best_for": "CostSkid reads running costs off the system itself: one Purified Water skid in IsoKit line art beside the title, a numbered leader from each part a cost row belongs to, and the running-cost table under it led by the same numbers.",
    "held": "5-7",
-   "pages": [
-    "svc-documentation",
-    "svc-service"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-service",
@@ -1491,9 +1495,9 @@
      "page": "svc-documentation",
      "slot": 1,
      "h": "Site safety information for your permit",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "7bab896cdd"
     },
@@ -1501,9 +1505,9 @@
      "page": "svc-service",
      "slot": 1,
      "h": "What it costs to run",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "f396ac4b6e"
     }
@@ -1513,13 +1517,11 @@
    "look": "coverage-map",
    "component": "CoverageMap",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: cols, rows, nav, and map: [{c: \"ON\", n: \"Ontario\", x: 4, y: 1, r: 0}] one tile per province or territory: code, name, column and row on the grid, and r, the index of the row that covers it (no invented places, only the tiles it lists); base: {c: \"ON\", label: \"Based in Ontario\"} (optional) the tile marked as home, with its label (copy from the page); its row is on the readout when the page opens.",
    "best_for": "CoverageMap sets a coverage table by region as one column per region beside an instrument readout: the region in hand, its severity 1 on-site time as the large figure, a seal stamp naming the CRN body and the engineering seal, and the tile map with its provinces lit.",
    "held": "5",
-   "pages": [
-    "contact-locations"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "contact-locations",
@@ -1575,9 +1577,9 @@
      "page": "contact-locations",
      "slot": 2,
      "h": "Can you support my site?",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "b9ee6e440e"
     }
@@ -1691,13 +1693,11 @@
    "look": "cutover-schedule",
    "component": "CutoverSchedule",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "(a steps block with holds): h, items [{t, d, hold, link}], ground, lane (optional: the water line's label, a drawing label, aria-hidden). A link makes the step's name the link.",
    "best_for": "CutoverSchedule sets how an upgrade runs as a schedule: each step a row with its bar on one shared, not-to-scale timeline, a hold diamond where someone signs, and your system's water line above, broken only at the step that names a planned shutdown.",
    "held": "5-9",
-   "pages": [
-    "project-plan"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-upgrades",
@@ -1743,9 +1743,9 @@
      "page": "project-plan",
      "slot": 0,
      "h": "Stages, what each leaves, and who signs",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "1de949059d"
     }
@@ -2207,13 +2207,11 @@
    "look": "fidelity-ladder",
    "component": "FidelityLadder",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, hold, link, sheet}]. sheet (optional): the drawing level, one of matrix, route, pid, iso, freeze, joints (default: that order by position).",
    "best_for": "FidelityLadder shows design stages as one drawing gaining detail on a navy blueprint band: every stage is a sheet with the same water package drawn at that stage's level (matrix, block route, P&ID, dimensioned isometric, frozen isometric, spools with their joints), joined by a run with a node per stage and a closed valve and \"Hold point\" stamp where you sign.",
    "held": "6",
-   "pages": [
-    "svc-design"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-design",
@@ -2259,9 +2257,9 @@
      "page": "svc-design",
      "slot": 0,
      "h": "Design stages, and what you approve",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "feffa8b377"
     }
@@ -2377,13 +2375,11 @@
    "look": "gate-line",
    "component": "GateLine",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, items [{t, d, hold, icon, link}], lane (optional, a drawing label, aria-hidden). icon: a line icon name (wIcon); a link makes the step's name the link.",
    "best_for": "GateLine draws a short process as one double-line pipe on a navy band: each step owns a run of pipe with a line icon above and its number, name and line below, and a gate valve sits on every joint between steps.",
    "held": "5",
-   "pages": [
-    "svc-upgrades"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-upgrades",
@@ -2419,9 +2415,9 @@
      "page": "svc-upgrades",
      "slot": 3,
      "h": "How an upgrade runs",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-04",
-     "last_seen": "2026-11-04",
+     "last_seen": "2026-12-08",
      "commit": "503a507",
      "hash": "930544108d"
     }
@@ -2734,13 +2730,11 @@
    "look": "hire-path",
    "component": "HirePath",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, icons}], fig (optional): the plate's caption, e.g. \"Test joint by [PP joining method]\" (through tx, so a placeholder stays one). icons: Icon names in the order the step's text names them.",
    "best_for": "HirePath sets the steps into a role as one drawing sheet: the section title and the practical interview's test joint drawn large as a duotone plate on the left, the steps on a slim vertical rail on the right, each with a gate tick, a mono number, its name and line.",
    "held": "4",
-   "pages": [
-    "careers"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "careers",
@@ -2786,9 +2780,9 @@
      "page": "careers",
      "slot": 1,
      "h": "How we hire",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-04",
-     "last_seen": "2026-11-04",
+     "last_seen": "2026-12-08",
      "commit": "503a507",
      "hash": "c3f7ef5795"
     }
@@ -2912,13 +2906,11 @@
    "look": "index-sheet",
    "component": "IndexSheet",
    "type": "docs",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, nav (the strip over the sheet), items [{t, d, key, link}], fold, fold_noun. key: the section's number and rule in flow. The fold applies on phones only (desktop shows the whole index).",
    "best_for": "IndexSheet shows a document package's index as one printed sheet: a limestone sheet on the navy band with the section title set very large, every section numbered in a ruled two-column grid with all its documents in view, and a folded leaf at the right carrying one isometric line drawing of the system the package comes with.",
    "held": "8-13",
-   "pages": [
-    "svc-documentation"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "cmp-documentation",
@@ -2974,9 +2966,9 @@
      "page": "svc-documentation",
      "slot": 0,
      "h": "The turnover package, section by section",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "2a96a03719"
     }
@@ -3114,13 +3106,11 @@
    "look": "issued-set",
    "component": "IssuedSet",
    "type": "docs",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, code, link, intent, sheet, use}], link, link_label, intent. sheet (optional): matrix, pid, spec or report (default from the name). use (optional): the qualification step the item's own text names as using it (\"IQ\"), shown as the stamp. Codes come from the DocList lookup (docCode).",
    "best_for": "IssuedSet shows the documents you receive as the issued set itself, dealt onto a desk: each document a sheet of paper at a slight turn with its code large, a miniature of what it looks like, its name and text, and a round stamp of the qualification step that uses it.",
    "held": "4",
-   "pages": [
-    "svc-design"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-design",
@@ -3156,9 +3146,9 @@
      "page": "svc-design",
      "slot": 1,
      "h": "What you receive",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "60e866f30e"
     }
@@ -3220,13 +3210,11 @@
    "look": "joint-spine",
    "component": "JointSpine",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: h, cols [field, what it proves, record], rows, fold, fold_noun. The column names show once as the log's legend (in each row for screen readers; shown per row on phones). The fold applies on phones only.",
    "best_for": "JointSpine shows a log as rows hanging off a pipe: a twin-wall pipe drops in beside the title, bends and runs down the log as its spine, and each row sits level with a numbered joint on it.",
    "held": "6-8",
-   "pages": [
-    "buying"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fabrication",
@@ -3292,9 +3280,9 @@
      "page": "buying",
      "slot": 1,
      "h": "What every proposal lists, line by line",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-04",
-     "last_seen": "2026-11-04",
+     "last_seen": "2026-12-08",
      "commit": "503a507",
      "hash": "03e1410be3"
     }
@@ -3304,13 +3292,11 @@
    "look": "joint-steps",
    "component": "JointSteps",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, method, items [{t, d, hold, link, stage}]. stage (optional): plan, receive, qualify, join, test, clean (default from the step's words). A step whose text names a witness point gets a \"Witness point\" tag (the sentence moves out of the text, unchanged); a hold step gets the stamp \"Hold point · Signed by …\".",
    "best_for": "JointSteps tells a fabrication sequence on one joint: a navy title column, a drawing sheet with the joint drawn large in isometric, and the steps on a numbered rail with hold point (HP) and witness point (WP) codes; as the rail is read, the sheet shows what that step does to the joint.",
    "held": "6",
-   "pages": [
-    "svc-fabrication"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fabrication",
@@ -3356,9 +3342,9 @@
      "page": "svc-fabrication",
      "slot": 1,
      "h": "From pipe to turnover",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "e544cf9f01"
     }
@@ -3368,13 +3354,11 @@
    "look": "joint-tag",
    "component": "JointTag",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: cols [field, what it proves, record], rows, fold, fold_noun, seam (\"plain\"). Optional parts (one per row: num, lot, welder, bead, visual, coupon, sign, cut; default from the field's words). The fold applies on phones only.",
    "best_for": "JointTag shows a joint log as a traceability tag hanging from the joint it records: a polypropylene pipe in side view, fused at a double-rolled bead, runs off both page edges, and the tag on its wire carries one form box per log field, each field's number pinned on the part of the joint it describes.",
    "held": "5-8",
-   "pages": [
-    "svc-fabrication"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fabrication",
@@ -3410,9 +3394,9 @@
      "page": "svc-fabrication",
      "slot": 0,
      "h": "One joint, one log line",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "8ba1f8b83b"
     }
@@ -3884,13 +3868,11 @@
    "look": "macro-leaders",
    "component": "MacroLeaders",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "cols (first is the row name), rows (cells, strings or {t, link}). No new fields.",
    "best_for": "MacroLeaders sets a comparison table beside a macro drawing (RO membrane leaves fanned over a plain PP pipe labelled \"PP pipe\"; no weld bead while the joining method is open, FD-18, DR-018) and calls each row out from it with a numbered marker and a leader, so a by-industry table reads as one piece of equipment serving every row.",
    "held": "4-8",
-   "pages": [
-    "news"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "industries",
@@ -3976,9 +3958,9 @@
      "page": "news",
      "slot": 1,
      "h": "Polypropylene or stainless steel for a PW loop",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "4a4d752aaa"
     }
@@ -3991,7 +3973,7 @@
    "status": "live",
    "fields": "as the router: cols (first is the situation column, the rest name the route's steps), rows (first cell the situation, each other cell a string or {t, link, intent}). A route whose cells link somewhere (the last link wins) is clickable as a whole through a pointer-only overlay; the real link stays the keyboard target, its intent rides on both. A value that opens with a [placeholder] is pending: dashed rule and \"To confirm\" (as Router). Best for 3 to 8 rows.",
    "best_for": "ManifoldRouter sets a router table as large type on a limestone sheet, every situation a branch off one manifold: the reader picks a situation, the water runs down to its branch and its route opens beside it.",
-   "held": "5-8",
+   "held": "4-8",
    "pages": [
     "home"
    ],
@@ -4090,11 +4072,21 @@
      "page": "home",
      "slot": 1,
      "h": "Start from where your project is",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "d3803d790e"
+    },
+    {
+     "page": "home",
+     "slot": 1,
+     "h": "Start from where your project is",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "1976c467ab"
     }
    ]
   },
@@ -4380,11 +4372,21 @@
      "page": "ind-personal-care",
      "slot": 0,
      "h": "Start from your situation",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-03",
-     "last_seen": "2026-11-03",
+     "last_seen": "2026-12-08",
      "commit": "f6841a4",
      "hash": "c7eb573a35"
+    },
+    {
+     "page": "ind-personal-care",
+     "slot": 0,
+     "h": "Start from your situation",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "1b34d89c1d"
     }
    ]
   },
@@ -4434,13 +4436,11 @@
    "look": "note-sheet",
    "component": "NoteSheet",
    "type": "register",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, topics, items [{t, topic, std, date, link, featured, spot, d}], fold, fold_noun.",
    "best_for": "NoteSheet is the notes register with its featured note previewed as a tall folded-corner drawing sheet beside the numbered rows, one flow leader joining the sheet to the note's row (pass 12 E, concept 254).",
    "held": "2-29",
-   "pages": [
-    "news"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "news",
@@ -4456,9 +4456,9 @@
      "page": "news",
      "slot": 0,
      "h": "The notes register",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "99973496f8"
     }
@@ -4540,11 +4540,21 @@
      "page": "ind-meddevice",
      "slot": 0,
      "h": "Start from your situation",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "a0c2d5ab2e"
+    },
+    {
+     "page": "ind-meddevice",
+     "slot": 0,
+     "h": "Start from your situation",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "a8c0d1d9e7"
     }
    ]
   },
@@ -4552,13 +4562,11 @@
    "look": "onboarding-fan",
    "component": "OnboardingFan",
    "type": "docs",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, code, key, link, intent}]. Codes come from the DocList lookup (docCode) unless the item names its own.",
    "best_for": "OnboardingFan shows a supplier-onboarding set as an open folder with one tabbed paper fanned out per item, each paper carrying a status-stamp slot, so procurement sees every paper it checks before award and the status of each at a glance (look `onboarding-fan`, a docs block).",
    "held": "7",
-   "pages": [
-    "buying"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "buying",
@@ -4584,9 +4592,9 @@
      "page": "buying",
      "slot": 3,
      "h": "Onboarding papers and their status",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "de7b80c3c1"
     }
@@ -5152,13 +5160,11 @@
    "look": "plan-checker",
    "component": "PlanChecker",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "(as: \"plans\"): cols [label, plan…] (a head may be {t, intent}), rows; the row whose label starts \"Suits\" goes in the head tile; fold (terms shown first), fold_noun; recommend (only when the page says so).",
    "best_for": "PlanChecker compares service plans as a checker of square tiles on limestone: one column per plan alternating navy and limestone, a head tile with a huge light slash numeral, the plan name and who it suits, a terms tile whose rows line up across the plans, and each plan's own button.",
    "held": "5-8",
-   "pages": [
-    "svc-service"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-service",
@@ -5214,9 +5220,9 @@
      "page": "svc-service",
      "slot": 0,
      "h": "Service plans: response, scope, price",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "0e52f45886"
     }
@@ -5282,13 +5288,11 @@
    "look": "pq-calendar",
    "component": "PqCalendar",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, hold, days}] (days: the phase's span in days for the grid; a phase without days is the routine plan that runs on to the end of the year), grid {points, days, rows, cols, unit, example} (the grid's size and axis words; points x days is the total shown), year {weeks, months, label} (52, 12). DR-018 rule 3 (display size is a claim): the total readout (giant numeral, unit, points x days) shows only when the block sets grid.points and grid.days, never a 12 x 28 default; optional grid.example: true prefixes it \"Example:\" (an example plan, not Aquemi's number). Without grid the sampling dots still draw at the default 12 x 28 size, with no count stated.",
    "best_for": "PqCalendar sets PQ phases as a short numbered stack beside one instrument readout: the sample count as a giant light numeral, the sampling grid that makes it and a tick scale of the year (look `pq-calendar`, steps block).",
    "held": "3",
-   "pages": [
-    "svc-cq"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-cq",
@@ -5334,9 +5338,9 @@
      "page": "svc-cq",
      "slot": 2,
      "h": "PQ in three phases",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "722f81ac9f"
     }
@@ -5418,11 +5422,21 @@
      "page": "home",
      "slot": 3,
      "h": "From order to water in use",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "bb24fb70c1"
+    },
+    {
+     "page": "home",
+     "slot": 3,
+     "h": "From order to water in use",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "d5d221957a"
     }
    ]
   },
@@ -5539,8 +5553,7 @@
    "best_for": "ReaderSplit sets an evidence table on a band split down the middle: the readers (auditors, inspectors) on the navy half, what each reads and where we answer it across the seam on the limestone half, row against row.",
    "held": "4-8",
    "pages": [
-    "first-system",
-    "project-plan"
+    "first-system"
    ],
    "instances": [
     {
@@ -5697,9 +5710,9 @@
      "page": "project-plan",
      "slot": 1,
      "h": "Who does what, and what is ready before installation",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "96155088e0"
     },
@@ -5877,13 +5890,11 @@
    "look": "record-trail",
    "component": "RecordTrail",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: cols [process, what it controls, record you can inspect], rows (cells strings or {t, link}), nav, fold, fold_noun (phones only: desktop shows every station). Records split at \";\".",
    "best_for": "RecordTrail sets the processes of a quality system as stations on one record trail, each station dropping the record sheet it leaves on a cord, the trail ending in a stack of sheets.",
    "held": "6-8",
-   "pages": [
-    "quality"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "cmp-quality",
@@ -5919,9 +5930,9 @@
      "page": "quality",
      "slot": 0,
      "h": "Each process, and the record it leaves",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "9b617764bb"
     }
@@ -6127,11 +6138,21 @@
      "page": "contact-proposal",
      "slot": 2,
      "h": "What each request returns",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "eb6bdfe",
      "hash": "ebe0464f57"
+    },
+    {
+     "page": "contact-proposal",
+     "slot": 1,
+     "h": "What each request returns",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "7648b1cc1b"
     }
    ]
   },
@@ -6139,13 +6160,11 @@
    "look": "response-clock",
    "component": "ResponseClock",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, link}]. A link makes the step's name the link. No hold points (a steps block with holds belongs to ProcessSteps or CutoverSchedule).",
    "best_for": "ResponseClock tells what happens when something goes wrong as a response clock: a large stopwatch dial with one numbered station per step around its rim, a running arc from the step that starts the clock, and the steps listed beside it with huge light numbers.",
    "held": "5",
-   "pages": [
-    "svc-service"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-service",
@@ -6211,9 +6230,9 @@
      "page": "svc-service",
      "slot": 3,
      "h": "When something goes wrong",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "9c2d796279"
     }
@@ -6275,13 +6294,11 @@
    "look": "retrofit-plant",
    "component": "RetrofitPlant",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a router table: h, intro, cols [upgrade, what changes, requalification, downtime, start with], rows (the last cell {t, link}). parts (optional): one entry per row naming the stage(s) it changes, space-separated (pre, gen, tank, loop, uv, toc, panel); a row without parts leaves the whole plant as existing.",
    "best_for": "RetrofitPlant shows common upgrades on the running plant the way a retrofit drawing does: the existing plant faint on a navy blueprint, the stages an upgrade changes lit, and the upgrades as a tab list with the picked one's terms beside it.",
    "held": "6-7",
-   "pages": [
-    "svc-upgrades"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-upgrades",
@@ -6347,9 +6364,9 @@
      "page": "svc-upgrades",
      "slot": 1,
      "h": "Common upgrades and their requalification",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "9220e30ca6"
     }
@@ -6401,13 +6418,11 @@
    "look": "review-reticles",
    "component": "ReviewReticles",
    "type": "grid",
-   "status": "live",
+   "status": "retired",
    "fields": "(a grid block, as: \"route\"): h, nav, items [{t, d, spot, part, code, link}]. part: an IsoKit part kind to draw; without it the spot picks one (binder, toc -> analyzer, ro-skid -> ro, storage-tank -> tank, heat-exchanger -> hx, cpu -> panel, pump, uv), else the spot's line icon. code (optional): a short mono area code, a drawing label (aria-hidden). A link makes the row's name a link (it still selects on focus).",
    "best_for": "ReviewReticles sets what an assessment reviews as a drawing register on a limestone sheet, with one inspection viewfinder that shows the pointed area's thing in IsoKit line art.",
    "held": "6",
-   "pages": [
-    "svc-upgrades"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-upgrades",
@@ -6463,9 +6478,9 @@
      "page": "svc-upgrades",
      "slot": 2,
      "h": "What the assessment reviews",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "966e50f024"
     }
@@ -6584,7 +6599,6 @@
    "best_for": "RiserValves sets a table of response times by request on a navy sheet with one riser pipe: a valve per request tees into its first response, and a second branch runs under it and turns up into what follows, so the eye goes from request to response to follow-up.",
    "held": "5-7",
    "pages": [
-    "contact-service",
     "ind-process"
    ],
    "instances": [
@@ -6712,9 +6726,9 @@
      "page": "contact-service",
      "slot": 1,
      "h": "Response times by request",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "68d7a9ae31"
     }
@@ -6724,13 +6738,11 @@
    "look": "role-loop",
    "component": "RoleLoop",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, cols [role, what you do, must have, base and travel, pay and opening], rows (strings; the last cell \"pay · status\"). Best for 1 to 6 roles (one or two rows of three); more roles still draw.",
    "best_for": "RoleLoop sets a table of roles as the bays of one twin-wall pipe loop on the navy band: the loop meanders over one role card and under the next and runs back on the second row, and each role's branch off the loop carries a valve that reads open or closed only when the role's own copy says so.",
    "held": "6",
-   "pages": [
-    "careers"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "careers",
@@ -6806,9 +6818,9 @@
      "page": "careers",
      "slot": 0,
      "h": "Roles, base and pay",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "226ece3f16"
     }
@@ -7380,13 +7392,11 @@
    "look": "signature-blocks",
    "component": "SignatureBlocks",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as the roles table: cols [document, written, reviewed], rows [[document, written, reviewed]] (strings or {t, link}), fold, fold_noun, key (optional [Aquemi, your side, both] labels; default \"Aquemi\", \"Your team\", \"Shared\").",
    "best_for": "SignatureBlocks sets a roles table (who writes, who reviews) as the signature block at the foot of each document, the party in each field shown by its box (look `signature-blocks`, table block `as: \"roles\"`).",
    "held": "5-8",
-   "pages": [
-    "svc-cq"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-cq",
@@ -7422,9 +7432,9 @@
      "page": "svc-cq",
      "slot": 1,
      "h": "Who writes, who reviews",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "4a1d80618c"
     }
@@ -7434,13 +7444,11 @@
    "look": "site-plates",
    "component": "SitePlates",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a table: cols, rows, fold, fold_noun, nav (the small line under the title), and optional art: one drawing key per row (\"office\", \"shop\", \"service\", \"parts\"; any other key or none draws an empty sheet).",
    "best_for": "SitePlates sets a table of sites (site, what happens here, address, contact and hours) as a ledger beside one navy drawing plate: the site you point at, focus or choose is drawn on the plate with numbered callouts for what happens there.",
    "held": "4",
-   "pages": [
-    "contact-locations"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "contact-locations",
@@ -7526,9 +7534,9 @@
      "page": "contact-locations",
      "slot": 1,
      "h": "Where to find us",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-04",
-     "last_seen": "2026-11-04",
+     "last_seen": "2026-12-08",
      "commit": "503a507",
      "hash": "fc49aedeb1"
     }
@@ -7610,11 +7618,21 @@
      "page": "about",
      "slot": 2,
      "h": "What changes for a Canadian site",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "e87ccea25e"
+    },
+    {
+     "page": "about",
+     "slot": 2,
+     "h": "What changes for a Canadian site",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "c13be5c392"
     }
    ]
   },
@@ -7748,11 +7766,21 @@
      "page": "about",
      "slot": 1,
      "h": "The people you would work with",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "3fb873a1cb"
+    },
+    {
+     "page": "about",
+     "slot": 1,
+     "h": "The people you would work with",
+     "status": "live",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08",
+     "commit": "b9f5000",
+     "hash": "d2460210d3"
     }
    ]
   },
@@ -8046,13 +8074,11 @@
    "look": "stage-tiles",
    "component": "StageTiles",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, link, label, art}]. label: a short line over the stage name (shown only when the name does not already contain it); art: \"piping\" for the drawing tile.",
    "best_for": "StageTiles sets ordered stages as a Swiss row of navy and limestone tiles, each led by a huge light slash numeral, with the heading in a navy band over them (look `stage-tiles`, steps block).",
    "held": "6",
-   "pages": [
-    "svc-cq"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-cq",
@@ -8088,9 +8114,9 @@
      "page": "svc-cq",
      "slot": 0,
      "h": "What each stage proves",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "48f2601553"
     }
@@ -8100,13 +8126,11 @@
    "look": "stair-router",
    "component": "StairRouter",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as the router: cols (first is the situation column), rows (first cell the situation, each other cell a string or {t, link, intent}).",
    "best_for": "StairRouter draws a router table (\"which situation are you in, where do you start\") as a rising staircase of situation cards over huge cropped outline type, every route open at once.",
    "held": "7-8",
-   "pages": [
-    "services"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "services",
@@ -8172,9 +8196,9 @@
      "page": "services",
      "slot": 0,
      "h": "Where to start",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "26e5ec778e"
     }
@@ -8860,13 +8884,11 @@
    "look": "test-sheet",
    "component": "TestSheet",
    "type": "steps",
-   "status": "live",
+   "status": "retired",
    "fields": "h, intro, items [{t, d, hold, link}], cols (optional header strip: [step, action, sign-off]; omitted, no strip), hold_label (the hold cell's label, default \"Hold point\"), tear (true: the last step sits below a perforation; default true when there are three or more steps).",
    "best_for": "TestSheet sets ordered steps as the protocol's own test sheet lying on a limestone table: ruled rows, tick boxes, signed and stamped hold points, the last step torn off along a perforation (look `test-sheet`, steps block).",
    "held": "6",
-   "pages": [
-    "svc-fat-sat"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fat-sat",
@@ -8912,9 +8934,9 @@
      "page": "svc-fat-sat",
      "slot": 2,
      "h": "From protocol to release, then SAT",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "d138a60912"
     }
@@ -9264,13 +9286,11 @@
    "look": "versus-spread",
    "component": "VersusSpread",
    "type": "table",
-   "status": "live",
+   "status": "retired",
    "fields": "as a versus table: cols [test, FAT label, SAT label] (the two labels also tag the drawing's boundaries), rows [[test, FAT cell, SAT cell]] (strings or {t, link}), conclusion [label, FAT side, SAT side], fold, fold_noun (the fold applies on phones only), row_parts (optional, one string per row: space-separated drawing parts the test covers, any of skid, ro, pump, panel, inst, valve, pipe, tank, loop, pou, util).",
    "best_for": "VersusSpread sets a FAT versus SAT table as an editorial spread: a navy mast with the heading at display scale, the numbered comparison table, and one line drawing of the installed system whose parts light for the test being read (look `versus-spread`, table block `as: \"versus\"`).",
    "held": "4-8",
-   "pages": [
-    "svc-fat-sat"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fat-sat",
@@ -9316,9 +9336,9 @@
      "page": "svc-fat-sat",
      "slot": 0,
      "h": "What FAT proves, what SAT proves",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-05",
-     "last_seen": "2026-11-05",
+     "last_seen": "2026-12-08",
      "commit": "c7b1342",
      "hash": "94b13bf89e"
     }
@@ -9328,13 +9348,11 @@
    "look": "visit-plan",
    "component": "VisitPlan",
    "type": "grid",
-   "status": "live",
+   "status": "retired",
    "fields": "(a grid block, as: \"route\"): h, items [{t, d, link, spot, end, part}]. part: the plant stage(s) the stop checks, space-separated: panel, toc, pre, gen, tank, loop, uv, wear, report (no part: a caption without a stop). \"end\": true on the last item draws its stop as the sign-off tick and sets it as the closing line. The drawing is fixed (one PW package); the stops and captions come from the items.",
    "best_for": "VisitPlan shows a service visit as a route around the system on one navy drawing band: the whole PW plant in IsoKit line art, the technician's walk as a dashed route on the floor in front of it with a numbered stop at each part the visit checks, the checks as captions along the base of the band, and the signed report as one limestone line that closes it.",
    "held": "5-7",
-   "pages": [
-    "svc-service"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-service",
@@ -9410,9 +9428,9 @@
      "page": "svc-service",
      "slot": 2,
      "h": "What a maintenance visit covers",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-23",
-     "last_seen": "2026-11-23",
+     "last_seen": "2026-12-08",
      "commit": "7a69563",
      "hash": "c2815f2e13"
     }
@@ -9540,13 +9558,11 @@
    "look": "wet-run-hmi",
    "component": "WetRunHmi",
    "type": "prose",
-   "status": "live",
+   "status": "retired",
    "fields": "h, points [{t, d, part, x, y}] (part: \"divert\", \"outlet\" or \"record\", the station the point is about; a point without one takes the next free part; x, y optional: the text block's top left in % of the drawing, default per part), modes [dry label, wet label] (the switch's two words, default \"Dry\", \"Water\"). at and figure are the fallback renderer's and are ignored here.",
    "best_for": "WetRunHmi sets an explainer as the test bay's water route on a navy blueprint ground: one double-wall pipe runs across the section and folds down and back up, each point sits beside its station, and a two-position switch runs the skid dry or with water (look `wet-run-hmi`, prose block `as: \"explainer\"`).",
    "held": "3",
-   "pages": [
-    "svc-fat-sat"
-   ],
+   "pages": [],
    "instances": [
     {
      "page": "svc-fat-sat",
@@ -9572,9 +9588,9 @@
      "page": "svc-fat-sat",
      "slot": 1,
      "h": "Water finds faults a dry check misses",
-     "status": "live",
+     "status": "retired",
      "first_seen": "2026-11-03",
-     "last_seen": "2026-11-03",
+     "last_seen": "2026-12-08",
      "commit": "bee7493",
      "hash": "d2ff7ec229"
     }

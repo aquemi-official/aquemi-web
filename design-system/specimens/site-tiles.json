@@ -263,9 +263,9 @@
    "page": "about",
    "slot": 2,
    "h": "What changes for a Canadian site",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "e87ccea25e",
    "block": {
@@ -292,6 +292,41 @@
       "link": "contact-locations#coverage",
       "icon": "valve",
       "fig": "truck"
+     }
+    ],
+    "look": "site-tiles"
+   }
+  },
+  {
+   "page": "about",
+   "slot": 2,
+   "h": "What changes for a Canadian site",
+   "status": "live",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "commit": "b9f5000",
+   "hash": "c13be5c392",
+   "block": {
+    "type": "grid",
+    "nav": "Canada",
+    "anchor": "canada",
+    "h": "What changes for a Canadian site",
+    "items": [
+     {
+      "t": "Witness your factory acceptance test (FAT)",
+      "d": "In Ontario, Canada, with reasonable notice.",
+      "icon": "gauge"
+     },
+     {
+      "t": "Designed for Canadian feed water",
+      "d": "Chloramine, cold winter intakes and seasonal swings set pretreatment and reverse osmosis (RO) sizing.",
+      "link": "emi-pt",
+      "icon": "softener"
+     },
+     {
+      "t": "Service and spares",
+      "d": "From Ontario, Canada, with spares held there.",
+      "icon": "valve"
      }
     ],
     "look": "site-tiles"

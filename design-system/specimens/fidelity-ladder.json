@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, intro, items [{t, d, hold, link, sheet}]. sheet (optional): the drawing level, one of matrix, route, pid, iso, freeze, joints (default: that order by position).",
  "best_for": "FidelityLadder shows design stages as one drawing gaining detail on a navy blueprint band: every stage is a sheet with the same water package drawn at that stage's level (matrix, block route, P&ID, dimensioned isometric, frozen isometric, spools with their joints), joined by a run with a node per stage and a closed valve and \"Hold point\" stamp where you sign.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-design",
@@ -191,9 +191,9 @@
    "page": "svc-design",
    "slot": 0,
    "h": "Design stages, and what you approve",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "feffa8b377",
    "block": {

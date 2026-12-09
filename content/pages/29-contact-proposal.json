@@ -11,51 +11,6 @@
  "primary_cta": "Choose your request",
  "blocks": [
   {
-   "type": "contact-routes",
-   "h": "Three ways in",
-   "routes": [
-    {
-     "t": "Request a proposal or review",
-     "d": "New system, upgrade or document review.",
-     "steps": [
-      "Send what you have",
-      "An engineer reads it",
-      "Written answer, then a proposal"
-     ],
-     "clock": "Written reply; time confirmed when you enquire",
-     "link": "contact-proposal",
-     "action": "Choose your request",
-     "current": true
-    },
-    {
-     "t": "Production stopped or water out of specification",
-     "d": "Severity 1. Use the service request and choose severity 1.",
-     "steps": [
-      "Send a service request",
-      "Triage confirms severity",
-      "Remote diagnosis, then on site"
-     ],
-     "clock": "Answered within the time set in your service plan",
-     "link": "contact-service",
-     "intent": "Fault now|Severity 1: production stopped or water out of specification",
-     "urgent": true,
-     "action": "Log a service request"
-    },
-    {
-     "t": "Qualify us as a supplier",
-     "d": "Audit our quality system, or receive our questionnaire pack.",
-     "steps": [
-      "Your questionnaire or scope",
-      "Pack, or audit dates and agenda",
-      "Questionnaire completed or audit held"
-     ],
-     "clock": "Reply in a time confirmed when you ask",
-     "link": "quality#audit",
-     "action": "Request an audit or pack"
-    }
-   ]
-  },
-  {
    "type": "form",
    "anchor": "intake",
    "nav": "Send",
@@ -91,35 +46,6 @@
        "help": "RFQ: request for quotation."
       },
       {
-       "kind": "note",
-       "when": "I have a URS or a draft",
-       "label": "Drafting? Our guide lists the rows to write and when polypropylene is the wrong choice.",
-       "link": "urs-guide",
-       "action": "Writing your URS"
-      },
-      {
-       "kind": "note",
-       "when": "I have an RFQ or a tender",
-       "label": "Your tender or request for quotation (RFQ), answered line by line; departures with their reasons.",
-       "link": "buying#answer",
-       "action": "How we answer a tender"
-      },
-      {
-       "kind": "note",
-       "when": "I have a system already",
-       "label": "A fault to fix now?",
-       "link": "contact-service#request",
-       "action": "Log a service request",
-       "intent": "Fault now"
-      },
-      {
-       "kind": "note",
-       "when": "I am qualifying suppliers",
-       "label": "Supplier audits and questionnaire packs have their own request on Quality management.",
-       "link": "quality#audit",
-       "action": "Request an audit or pack"
-      },
-      {
        "label": "What do you need?",
        "kind": "radio",
        "required": true,
@@ -131,13 +57,6 @@
         "Review of another document"
        ],
        "help": "A gap review marks each gap; a compliance matrix shows how each line is met."
-      },
-      {
-       "kind": "note",
-       "when": "Proposal against your URS|Sizing proposal",
-       "label": "Every proposal lists the same lines, each marked included, priced option or by others.",
-       "link": "buying#proposal",
-       "action": "What every proposal contains"
       },
       {
        "label": "Which document?",
@@ -174,7 +93,6 @@
         "P-40",
         "P-80",
         "Dosing tank",
-        "Portable CIP",
         "A-9",
         "Not sure: tell me which fits"
        ],
@@ -512,10 +430,7 @@
     ],
     [
      "I have an RFQ or a tender",
-     {
-      "t": "Proposal in your numbering, with your bid form filled in",
-      "link": "buying#answer"
-     },
+     "Proposal in your numbering, with your bid form filled in",
      "Confirmed when you enquire",
      "Discussed when you enquire"
     ],
@@ -539,10 +454,7 @@
     ],
     [
      "I am qualifying suppliers",
-     {
-      "t": "Audit or questionnaire pack, on Quality management",
-      "link": "quality#audit"
-     },
+     "Audit or questionnaire pack, on Quality management",
      "Confirmed when you ask",
      "Discussed when you ask"
     ],

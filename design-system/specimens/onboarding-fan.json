@@ -4,7 +4,7 @@
  "type": "docs",
  "fields": "h, intro, items [{t, d, code, key, link, intent}]. Codes come from the DocList lookup (docCode) unless the item names its own.",
  "best_for": "OnboardingFan shows a supplier-onboarding set as an open folder with one tabbed paper fanned out per item, each paper carrying a status-stamp slot, so procurement sees every paper it checks before award and the status of each at a glance (look `onboarding-fan`, a docs block).",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "buying",
@@ -134,9 +134,9 @@
    "page": "buying",
    "slot": 3,
    "h": "Onboarding papers and their status",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "de7b80c3c1",
    "block": {

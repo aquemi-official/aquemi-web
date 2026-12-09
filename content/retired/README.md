@@ -12,6 +12,32 @@ Pages for products Aquemi does not offer at this time. They are kept here unchan
 
 The current offering is a modular polypropylene (PP) package with PVC pretreatment: pretreatment, RO, DI/EDI and distribution. Stainless steel piped systems are not offered.
 
+## Focus on the offering (retired 2026-12-08)
+
+The owner asked for a site that shows the equipment and the industries it serves, with one way to get in touch. Seventeen pages moved to `focus-2026-12/` unchanged: Portable CIP (a stub), every Services page (the hub, the URS guide, the project plan, design, fabrication, FAT and SAT, commissioning and qualification, the documentation package, service and spare parts, upgrades and retrofits) and, under Company, buying, quality management, careers, technical notes, locations and the service request. Company keeps About and Request a proposal. The nav bar's "Service request" link and the phone menu's urgent block show only while a service-request page exists.
+
+| Page | Where it went |
+| --- | --- |
+| `08e-portable-cip.json` (Portable CIP) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `10-services.json` (Services) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `10a-urs-guide.json` (Writing your URS) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `10b-project-plan.json` (How a project runs) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `11-svc-design.json` (Process design and engineering) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `12-svc-fabrication.json` (Fabrication) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `13-svc-fat-sat.json` (FAT and SAT) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `14-svc-cq.json` (Commissioning and qualification) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `14a-svc-documentation.json` (Documentation package) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `15-svc-service.json` (Service and spare parts) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `16-svc-upgrades.json` (Upgrades and retrofits) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `26a-buying.json` (Buying from Aquemi) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `26b-quality.json` (Quality management) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `27-careers.json` (Careers) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `28-news.json` (Technical notes) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `30-contact-service.json` (Service request) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+| `31-contact-locations.json` (Locations) | retired; links to it were dropped, or sent to the proposal form where a request was the point |
+
+Links from the surviving pages: a related or index entry was dropped (related lists refilled from equipment, EMI, industries, about and the proposal form); a table cell or grid item kept its words and lost its link; a form note that pointed elsewhere was removed; a hero's second button became "Request a proposal" (with the form option that matches the page) or, on EMI, "Typical configurations". The "I need to" row keeps "plan our first system", "request a proposal" and "check our use fits". The retired looks stay in the section library with their last content.
+
 ## EMI and Products restructure (retired 2026-11-23)
 
 The Systems section became **EMI**, the modular skid system (PT, RO, EDI, SDS skids and Controls), and a **Products** section was added for the standard items (P-40, P-80, dosing tank, A-9 (first drafted as AeroWell; renamed 2026-11-29)). Two pages were retired to `products-2026-11/`; nothing of theirs that buyers use was lost:

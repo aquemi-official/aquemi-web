@@ -12,8 +12,8 @@
  "primary_cta_intent": "Not sure yet: talk to an engineer",
  "primary_cta_link": "contact-proposal",
  "secondary_cta": {
-  "label": "How buying from us works",
-  "link": "buying"
+  "label": "Request a proposal",
+  "link": "contact-proposal"
  },
  "blocks": [
   {
@@ -42,20 +42,17 @@
     {
      "p": "Quality system",
      "v": "Status on request",
-     "m": "Audit on reasonable notice",
-     "link": "quality#certification"
+     "m": "Audit on reasonable notice"
     },
     {
      "p": "Head office",
      "v": "Ontario, Canada",
-     "m": "Contact details on the Locations page",
-     "link": "contact-locations#locations"
+     "m": "Contact details on the Locations page"
     },
     {
      "p": "Shop and test bay",
      "v": "Ontario, Canada",
-     "m": "Visit with reasonable notice",
-     "link": "contact-locations#visit"
+     "m": "Visit with reasonable notice"
     }
    ],
    "look": "colophon"
@@ -69,8 +66,7 @@
    "items": [
     {
      "t": "Commercial lead",
-     "d": "Your contact for scope, terms, supplier onboarding and company facts.",
-     "link": "buying"
+     "d": "Your contact for scope, terms, supplier onboarding and company facts."
     },
     {
      "t": "Industrial automation engineer",
@@ -79,8 +75,7 @@
     },
     {
      "t": "Modular manufacturing and design specialist",
-     "d": "Ask about skid design, fabrication and joint records.",
-     "link": "svc-fabrication"
+     "d": "Ask about skid design, fabrication and joint records."
     }
    ],
    "parts": [
@@ -111,7 +106,6 @@
     {
      "t": "Witness your factory acceptance test (FAT)",
      "d": "In Ontario, Canada, with reasonable notice.",
-     "link": "svc-fat-sat",
      "icon": "gauge"
     },
     {
@@ -123,9 +117,7 @@
     {
      "t": "Service and spares",
      "d": "From Ontario, Canada, with spares held there.",
-     "link": "contact-locations#coverage",
-     "icon": "valve",
-     "fig": "truck"
+     "icon": "valve"
     }
    ],
    "look": "site-tiles"
@@ -138,15 +130,11 @@
    "items": [
     {
      "q": "What happens to our system if a key person leaves?",
-     "a": "The knowledge is in the records: specification, as-built drawings, joint records as set out in your proposal, software backup, FAT and qualification reports. You receive them at handover, so whoever takes over works from them.",
-     "link": "svc-documentation#index",
-     "link_label": "See the documentation package"
+     "a": "The knowledge is in the records: specification, as-built drawings, joint records as set out in your proposal, software backup, FAT and qualification reports. You receive them at handover, so whoever takes over works from them."
     },
     {
      "q": "How do we qualify you as a supplier?",
-     "a": "Audit our quality system on reasonable notice, and witness your FAT before shipment. References and site visits are arranged with our commercial lead during qualification.",
-     "link": "quality#verify",
-     "link_label": "How to qualify us"
+     "a": "Audit our quality system on reasonable notice, and witness your FAT before shipment. References and site visits are arranged with our commercial lead during qualification."
     }
    ]
   },
@@ -155,11 +143,8 @@
    "h": "Check what we say here",
    "items": [
     "emi#limits",
-    "quality",
-    "buying",
     "emi#configurations",
-    "industries",
-    "project-plan"
+    "industries"
    ]
   }
  ],

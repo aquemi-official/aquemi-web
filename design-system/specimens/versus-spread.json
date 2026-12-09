@@ -4,7 +4,7 @@
  "type": "table",
  "fields": "as a versus table: cols [test, FAT label, SAT label] (the two labels also tag the drawing's boundaries), rows [[test, FAT cell, SAT cell]] (strings or {t, link}), conclusion [label, FAT side, SAT side], fold, fold_noun (the fold applies on phones only), row_parts (optional, one string per row: space-separated drawing parts the test covers, any of skid, ro, pump, panel, inst, valve, pipe, tank, loop, pou, util).",
  "best_for": "VersusSpread sets a FAT versus SAT table as an editorial spread: a navy mast with the heading at display scale, the numbered comparison table, and one line drawing of the installed system whose parts light for the test being read (look `versus-spread`, table block `as: \"versus\"`).",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-fat-sat",
@@ -334,9 +334,9 @@
    "page": "svc-fat-sat",
    "slot": 0,
    "h": "What FAT proves, what SAT proves",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "94b13bf89e",
    "block": {

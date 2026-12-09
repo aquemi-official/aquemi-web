@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, intro, items [{t, d, hold, days}] (days: the phase's span in days for the grid; a phase without days is the routine plan that runs on to the end of the year), grid {points, days, rows, cols, unit, example} (the grid's size and axis words; points x days is the total shown), year {weeks, months, label} (52, 12). DR-018 rule 3 (display size is a claim): the total readout (giant numeral, unit, points x days) shows only when the block sets grid.points and grid.days, never a 12 x 28 default; optional grid.example: true prefixes it \"Example:\" (an example plan, not Aquemi's number). Without grid the sampling dots still draw at the default 12 x 28 size, with no count stated.",
  "best_for": "PqCalendar sets PQ phases as a short numbered stack beside one instrument readout: the sample count as a giant light numeral, the sampling grid that makes it and a tick scale of the year (look `pq-calendar`, steps block).",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-cq",
@@ -198,9 +198,9 @@
    "page": "svc-cq",
    "slot": 2,
    "h": "PQ in three phases",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "722f81ac9f",
    "block": {

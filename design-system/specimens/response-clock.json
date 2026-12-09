@@ -4,7 +4,7 @@
  "type": "steps",
  "fields": "h, intro, items [{t, d, link}]. A link makes the step's name the link. No hold points (a steps block with holds belongs to ProcessSteps or CutoverSchedule).",
  "best_for": "ResponseClock tells what happens when something goes wrong as a response clock: a large stopwatch dial with one numbered station per step around its rim, a running arc from the step that starts the clock, and the steps listed beside it with huge light numbers.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-service",
@@ -250,9 +250,9 @@
    "page": "svc-service",
    "slot": 3,
    "h": "When something goes wrong",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "9c2d796279",
    "block": {

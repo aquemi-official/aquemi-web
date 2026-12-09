@@ -12,8 +12,9 @@
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I know my product, not my water spec|Medical devices",
  "secondary_cta": {
-  "label": "Qualify us as a supplier",
-  "link": "quality"
+  "label": "Request a proposal",
+  "link": "contact-proposal",
+  "intent": "I am qualifying suppliers"
  },
  "blocks": [
   {
@@ -30,26 +31,17 @@
     [
      "Endotoxin or bioburden drifting at the washer inlet",
      "Your rinse water limit at risk; first, assess loop, sample point and trends",
-     {
-      "t": "Out-of-trend results",
-      "link": "svc-upgrades#observation"
-     }
+     "Out-of-trend results"
     ],
     [
      "A new device or line",
      "Rinse water limits worked back from your device limits",
-     {
-      "t": "Process design",
-      "link": "svc-design"
-     }
+     "Process design"
     ],
     [
      "A supplier questionnaire or audit due",
      "Our quality system status, audit access and quality agreement",
-     {
-      "t": "Supplier quality",
-      "link": "quality"
-     }
+     "Supplier quality"
     ],
     [
      "A first PW system for a small plant",
@@ -184,9 +176,7 @@
     },
     {
      "q": "Is the water system validated or qualified?",
-     "a": "Qualified. You validate the cleaning process (ISO 13485:2016, 7.5.6). The water system is qualified by installation and operational qualification (IQ, OQ), then performance qualification (PQ) from routine sampling.",
-     "link": "svc-cq#roles",
-     "link_label": "See who writes, who reviews"
+     "a": "Qualified. You validate the cleaning process (ISO 13485:2016, 7.5.6). The water system is qualified by installation and operational qualification (IQ, OQ), then performance qualification (PQ) from routine sampling."
     },
     {
      "q": "Is hospital reprocessing water the same grade as ours?",
@@ -201,9 +191,8 @@
    "h": "Where to go next",
    "items": [
     "ind-hospital-lab",
-    "quality",
-    "svc-documentation",
-    "emi#configurations"
+    "emi#configurations",
+    "equipment"
    ]
   }
  ],

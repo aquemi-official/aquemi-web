@@ -4,7 +4,7 @@
  "type": "docs",
  "fields": "h, intro, items [{t, d, code, link, intent, sheet, use}], link, link_label, intent. sheet (optional): matrix, pid, spec or report (default from the name). use (optional): the qualification step the item's own text names as using it (\"IQ\"), shown as the stamp. Codes come from the DocList lookup (docCode).",
  "best_for": "IssuedSet shows the documents you receive as the issued set itself, dealt onto a desk: each document a sheet of paper at a slight turn with its code large, a miniature of what it looks like, its name and text, and a round stamp of the qualification step that uses it.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-design",
@@ -130,9 +130,9 @@
    "page": "svc-design",
    "slot": 1,
    "h": "What you receive",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "60e866f30e",
    "block": {

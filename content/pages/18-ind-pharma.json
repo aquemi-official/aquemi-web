@@ -12,8 +12,9 @@
  "primary_cta_link": "contact-proposal",
  "primary_cta_intent": "I know my product, not my water spec|Pharmaceutical drug products",
  "secondary_cta": {
-  "label": "Answering a water observation",
-  "link": "svc-upgrades#observation"
+  "label": "Request a proposal",
+  "link": "contact-proposal",
+  "intent": "I have a system already"
  },
  "blocks": [
   {
@@ -30,10 +31,7 @@
     [
      "A new line, or more points of use",
      "More PW, tied into a qualified plant",
-     {
-      "t": "Upgrades and retrofits",
-      "link": "svc-upgrades"
-     }
+     "Upgrades and retrofits"
     ],
     [
      "You make products for several client companies",
@@ -47,10 +45,7 @@
     [
      "An inspection due, an observation, or results out of trend",
      "Water quality at risk; first, assess design, trends and records.",
-     {
-      "t": "After a water observation",
-      "link": "svc-upgrades#observation"
-     }
+     "After a water observation"
     ],
     [
      "A new plant, or your first PW system",
@@ -255,9 +250,7 @@
    "items": [
     "emi-ro",
     "emi#limits",
-    "quality",
-    "emi#configurations",
-    "urs-guide"
+    "emi#configurations"
    ]
   }
  ],

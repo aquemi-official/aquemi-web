@@ -4,7 +4,7 @@
  "type": "table",
  "fields": "as a router table: h, intro, cols [upgrade, what changes, requalification, downtime, start with], rows (the last cell {t, link}). parts (optional): one entry per row naming the stage(s) it changes, space-separated (pre, gen, tank, loop, uv, toc, panel); a row without parts leaves the whole plant as existing.",
  "best_for": "RetrofitPlant shows common upgrades on the running plant the way a retrofit drawing does: the existing plant faint on a navy blueprint, the stages an upgrade changes lit, and the upgrades as a tab list with the picked one's terms beside it.",
- "status": "live",
+ "status": "retired",
  "instances": [
   {
    "page": "svc-upgrades",
@@ -616,9 +616,9 @@
    "page": "svc-upgrades",
    "slot": 1,
    "h": "Common upgrades and their requalification",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "9220e30ca6",
    "block": {

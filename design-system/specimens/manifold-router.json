@@ -845,9 +845,9 @@
    "page": "home",
    "slot": 1,
    "h": "Start from where your project is",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-08",
    "commit": "c7b1342",
    "hash": "d3803d790e",
    "block": {
@@ -907,6 +907,69 @@
        "t": "Service request",
        "link": "contact-service",
        "intent": "Fault now|Severity 1: production stopped or water out of specification"
+      }
+     ]
+    ],
+    "look": "manifold-router"
+   }
+  },
+  {
+   "page": "home",
+   "slot": 1,
+   "h": "Start from where your project is",
+   "status": "live",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "commit": "b9f5000",
+   "hash": "1976c467ab",
+   "block": {
+    "type": "table",
+    "as": "router",
+    "anchor": "start",
+    "h": "Start from where your project is",
+    "cols": [
+     "Your situation",
+     "Send us",
+     "What comes back",
+     "Where to start"
+    ],
+    "rows": [
+     [
+      "Planning your first water system",
+      "What you make, and roughly how much water a day",
+      "The grade each step needs, the package and how to estimate cost",
+      {
+       "t": "Your first system and its cost",
+       "link": "first-system"
+      }
+     ],
+     [
+      "Not drugs or devices: hospitals, labs, personal care, food or industrial",
+      "What the water is for, and the limit you work to",
+      "Where the water goes in your industry, and who sets its limit",
+      {
+       "t": "Where our water goes",
+       "link": "industries#map"
+      }
+     ],
+     [
+      "A URS, approved or in draft",
+      "Your URS and feed water analysis",
+      "A proposal, or a gap review of a draft",
+      {
+       "t": "Send your URS",
+       "link": "contact-proposal",
+       "intent": "I have a URS or a draft"
+      }
+     ],
+     [
+      "Fixing an inspection finding or a water bottleneck",
+      "What to change, or the observation",
+      "Options, with the downtime of each",
+      {
+       "t": "Options for an existing system",
+       "link": "contact-proposal",
+       "intent": "I have a system already"
       }
      ]
     ],

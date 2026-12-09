@@ -390,9 +390,9 @@
    "page": "ind-meddevice",
    "slot": 0,
    "h": "Start from your situation",
-   "status": "live",
+   "status": "retired",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-08",
    "commit": "7a69563",
    "hash": "a0c2d5ab2e",
    "block": {
@@ -429,6 +429,54 @@
        "t": "Supplier quality",
        "link": "quality"
       }
+     ],
+     [
+      "A first PW system for a small plant",
+      "Cost, scope and your team’s first year",
+      {
+       "t": "Your first PW system",
+       "link": "first-system"
+      }
+     ]
+    ],
+    "look": "numeral-index",
+    "anchor": "start"
+   }
+  },
+  {
+   "page": "ind-meddevice",
+   "slot": 0,
+   "h": "Start from your situation",
+   "status": "live",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "commit": "b9f5000",
+   "hash": "a8c0d1d9e7",
+   "block": {
+    "type": "table",
+    "as": "router",
+    "nav": "Where to start",
+    "h": "Start from your situation",
+    "cols": [
+     "Your situation",
+     "What you need",
+     "Start with"
+    ],
+    "rows": [
+     [
+      "Endotoxin or bioburden drifting at the washer inlet",
+      "Your rinse water limit at risk; first, assess loop, sample point and trends",
+      "Out-of-trend results"
+     ],
+     [
+      "A new device or line",
+      "Rinse water limits worked back from your device limits",
+      "Process design"
+     ],
+     [
+      "A supplier questionnaire or audit due",
+      "Our quality system status, audit access and quality agreement",
+      "Supplier quality"
      ],
      [
       "A first PW system for a small plant",
